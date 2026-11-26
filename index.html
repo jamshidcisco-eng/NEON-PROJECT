@@ -1,0 +1,2054 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QÖRIQLAŞ DEPARTAMENTI</title>
+<link rel="icon" type="image/png" href="assets/department-logo.png">
+<link rel="apple-touch-icon" href="assets/department-logo.png">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--c:#00f0ff;--m:#ff2bd6;--sidebar-width:220px;color-scheme:dark}
+:root[data-theme="light"]{color-scheme:light;--c:#007f9e;--m:#bd248f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{height:100%;margin:0;background:#05060f;color:#cfefff;font-family:system-ui,sans-serif;overflow:hidden}
+:root[data-theme="light"] html,:root[data-theme="light"] body{background:#e8eef5;color:#18283b}
+:root[data-theme="light"] .sidebar{background:#f5f8fc;border-color:#a9c1d5;box-shadow:8px 0 24px #233c5418}
+:root[data-theme="light"] .nav-title{color:#60748a}
+:root[data-theme="light"] .nav button{color:#42576d}
+:root[data-theme="light"] .nav button:hover{background:#dcecff;color:#123b68;border-color:#72aeea}
+:root[data-theme="light"] .nav button.on{background:#d8f6fb;border-color:#7dcbd7;color:#00677d}
+:root[data-theme="light"] .bar{background:#f5f8fceF;border-bottom:1px solid #c8d6e4}
+:root[data-theme="light"] .bar b{color:#00677d;text-shadow:none}
+:root[data-theme="light"] button{background:#edf4fa;color:#00677d;border-color:#78afc4;box-shadow:0 2px 8px #284b6820}
+:root[data-theme="light"] button:not(.password-toggle):hover{background:#d7eaff;border-color:#4389d1;color:#123b68;box-shadow:0 0 14px #4389d155}
+:root[data-theme="light"] #dashboard{background:radial-gradient(ellipse at 85% 0%,#d7eafa 0,transparent 42%),#edf2f7}
+:root[data-theme="light"] .dash-heading h1,:root[data-theme="light"] .dash-card h2{color:#1b2f45}
+:root[data-theme="light"] .dash-heading p,:root[data-theme="light"] .dash-card .sub{color:#667c92}
+:root[data-theme="light"] .demo-badge,:root[data-theme="light"] .status-badge{background:#edf3f8;border-color:#c4d2df;color:#435c73}
+:root[data-theme="light"] .metric{background:linear-gradient(145deg,#fff,#eaf1f7);border-color:#d3dfe9;box-shadow:0 8px 22px #284b6812}
+:root[data-theme="light"] .metric:hover{background:linear-gradient(145deg,#f3f9ff,#e1efff)}
+:root[data-theme="light"] .metric-top,:root[data-theme="light"] .metric-note{color:#60758a}
+:root[data-theme="light"] .metric-value{color:#1b2f45}
+:root[data-theme="light"] .metric.waiting .metric-value{color:#74869a}
+:root[data-theme="light"] .dash-card{background:#f8fafc;border-color:#d4dfe8}
+:root[data-theme="light"] .floor-row,:root[data-theme="light"] .camera-row{background:#edf3f8;border-color:#d8e2eb}
+:root[data-theme="light"] .floor-row:hover,:root[data-theme="light"] .camera-row:hover{background:#e0edfa}
+:root[data-theme="light"] .floor-name,:root[data-theme="light"] .camera-name{color:#243b52}
+:root[data-theme="light"] .floor-detail,:root[data-theme="light"] .camera-detail{color:#667c92}
+:root[data-theme="light"] .notice{background:#fff7e6;color:#66552e}
+:root[data-theme="light"] #module{background:#eaf0f6f2}
+:root[data-theme="light"] #module .module-card{background:#f8fafc;border-color:#9bbbd0;box-shadow:0 0 28px #284b681b}
+:root[data-theme="light"] #module h1{color:#00677d}
+:root[data-theme="light"] #module p{color:#536b81}
+:root[data-theme="light"] #switchView h1,:root[data-theme="light"] #phoneView h1{color:#1b2f45}
+:root[data-theme="light"] #switchView p,:root[data-theme="light"] #phoneView p{color:#60758a}
+:root[data-theme="light"] #switchView .switch-summary,:root[data-theme="light"] #phoneView .switch-summary{background:#f4f8fc;color:#20546a;border-color:#a6c4d6}
+:root[data-theme="light"] .switch-rack-menu,:root[data-theme="light"] .switch-details{background:#f7fafdeF;border-color:#a7c3d6}
+:root[data-theme="light"] .switch-rack-menu h2,:root[data-theme="light"] .switch-details h2{color:#1b3c55}
+:root[data-theme="light"] .switch-details p,:root[data-theme="light"] .switch-note{color:#61788d}
+:root[data-theme="light"] .switch-port{background:#edf3f8;color:#43586c;border-color:#d4dfe8}
+:root[data-theme="light"] .switch-port.demo-warning::before{background:#c78600}
+:root[data-theme="light"] #phoneInfo{background:#f6fafdeF;border-color:#82b5c5}
+:root[data-theme="light"] #phoneInfo span{color:#526a80}
+:root[data-theme="light"] #panel{background:#f5f8fcef;color:#243b52}
+:root[data-theme="light"] #panel .h{color:#243b52}
+:root[data-theme="light"] .login-screen{background:radial-gradient(ellipse at 50% 35%,#d7eafa 0,transparent 55%),#e8eef5f5}
+:root[data-theme="light"] .login-card{background:#f8fafc;border-color:#a9c1d5;box-shadow:0 0 42px #284b6820}
+:root[data-theme="light"] .login-card h1{color:#1b2f45}
+:root[data-theme="light"] .login-card p{color:#60758a}
+:root[data-theme="light"] .login-card label{color:#40566c}
+:root[data-theme="light"] .login-card input{background:#fff;color:#1b2f45;border-color:#b8c8d7}
+:root[data-theme="light"] .password-toggle{color:#526a80!important}
+#app{position:absolute;inset:0 0 0 var(--sidebar-width);touch-action:none}
+body.dashboard-active #app{visibility:hidden;pointer-events:none}
+body.dashboard-active #hud,body.dashboard-active #panel,body.dashboard-active #fl{display:none}
+body.users-active #app{visibility:hidden;pointer-events:none}
+body.cameras-active #app{visibility:hidden;pointer-events:none}
+.sidebar{position:absolute;z-index:8;inset:0 auto 0 0;width:var(--sidebar-width);padding:18px 12px;background:#080b16;border-right:1px solid #00f0ff44;box-shadow:8px 0 24px #0008;box-sizing:border-box;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:9px;padding:0 2px 22px;color:var(--c);font-size:11px;font-weight:800;line-height:1.35;letter-spacing:.5px;text-shadow:0 0 8px #00f0ff88}
+.brand img{width:52px;height:52px;flex:0 0 52px;object-fit:cover;border-radius:50%;border:1px solid #d5b45b;box-shadow:0 0 10px #d5b45b44}
+.nav-title{padding:0 8px 8px;color:#6b8199;font-size:10px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase}
+.nav{display:flex;flex-direction:column;gap:6px}
+.nav button{width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;text-align:left;border:1px solid transparent;background:transparent;color:#a8bed2;box-shadow:none;border-radius:9px;transform-origin:left center;transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .18s ease,box-shadow .18s ease}
+.nav button:hover{transform:scale(1.035);background:#102743;color:#e8fbff;border-color:#00aaff66;box-shadow:0 0 14px #008cff24}
+.nav button.on{background:#00f0ff14;border-color:#00f0ff55;color:var(--c);box-shadow:inset 3px 0 var(--c),0 0 12px #00f0ff14}
+.nav button[hidden]{display:none}
+.nav-icon{width:20px;text-align:center;color:#6d849e;font-size:15px}
+.nav button.on .nav-icon{color:var(--c)}
+.nav-bottom{margin-top:auto;padding-top:12px;border-top:1px solid #ffffff12}
+.bar{position:absolute;z-index:7;top:env(safe-area-inset-top,0px);left:var(--sidebar-width);right:0;padding:10px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px;pointer-events:none}
+.bar b{font-size:clamp(9px,1.3vw,14px)}
+.bar b{color:var(--c);text-shadow:0 0 8px var(--c);letter-spacing:1px}
+.live{color:#3dff8a;font-size:12px}
+#logoutBtn{pointer-events:auto;margin-left:12px;padding:6px 10px;border-color:#00f0ff66;font-size:11px}
+.user-profile{display:flex;align-items:center;gap:8px;min-width:0;pointer-events:auto}
+.user-avatar{width:32px;height:32px;flex:0 0 32px;border:1px solid #00f0ff88;border-radius:50%;object-fit:cover;background:#102743;box-shadow:0 0 10px #00d9ff33}
+.user-avatar-fallback{display:grid;place-items:center;color:#cfefff;font-size:12px;font-weight:800}
+.user-name{max-width:180px;overflow:hidden;color:#cfefff;font-size:12px;font-weight:650;text-overflow:ellipsis;white-space:nowrap}
+:root[data-theme="light"] .user-name,:root[data-theme="light"] .user-avatar-fallback{color:#243b52}
+.logout-icon{pointer-events:auto;margin-left:4px;padding:6px 8px;font-size:16px;line-height:1}
+.preferences{display:flex;align-items:center;gap:6px;pointer-events:auto}
+.preferences label{font-size:10px;color:#91a5b9}
+.preferences select{padding:5px 7px;border:1px solid #00f0ff66;border-radius:7px;background:#0a1226;color:#cfefff;font-size:11px}
+:root[data-theme="light"] .preferences label{color:#60758a}
+:root[data-theme="light"] .preferences select{background:#edf4fa;color:#243b52;border-color:#a7c3d6}
+:root[data-theme="light"] .user-avatar{background:#dcecff;border-color:#78afc4}
+.login-screen{position:fixed;z-index:100;isolation:isolate;inset:0;display:grid;place-items:center;padding:24px;box-sizing:border-box;background:radial-gradient(ellipse at 50% 35%,#102139 0,transparent 55%),#05060ff5}
+.login-screen[hidden]{display:none}
+.login-tech-pattern{position:absolute;z-index:-1;inset:0;overflow:hidden;pointer-events:none;opacity:.9;background:radial-gradient(ellipse at 50% 52%,rgba(0,76,112,.2),transparent 48%),linear-gradient(180deg,#03101b 0%,#041522 48%,#020b14 100%)}
+.login-tech-pattern svg{position:absolute;inset:0;width:100%;height:100%;filter:drop-shadow(0 0 6px #00d9ff77)}
+.login-snow{position:absolute;z-index:1;inset:0;width:100%;height:100%;pointer-events:none}
+.login-tech-trace{fill:none;stroke:#00baff;stroke-width:1.3;stroke-opacity:.62;stroke-dasharray:2 13;stroke-linecap:round;animation:loginTechFlow 11s linear infinite}
+.login-tech-trace:nth-of-type(2n){animation-duration:16s;animation-direction:reverse;stroke-opacity:.3}
+.login-tech-wave{fill:none;stroke:#008dce;stroke-width:2.4;stroke-opacity:.28;filter:blur(3px);animation:loginTechWave 7s ease-in-out infinite alternate}
+.login-tech-mesh{fill:none;stroke:#168bff;stroke-width:1;stroke-opacity:.3;stroke-dasharray:2 8;stroke-linecap:round;animation:loginTechFlow 17s linear infinite}
+.login-tech-mesh-group{animation:loginTechWave 8s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.login-tech-node{fill:#20d8ff;fill-opacity:.9;filter:drop-shadow(0 0 5px #00bfff);animation:loginTechPulse 2.4s ease-in-out infinite alternate}
+.login-tech-node:nth-of-type(2n){animation-delay:-1.2s}
+.login-tech-particle{fill:#22ceff;fill-opacity:.72;filter:drop-shadow(0 0 4px #00bfff);animation:loginTechDrift 6s ease-in-out infinite alternate}
+.login-tech-particle:nth-of-type(3n){animation-delay:-2s;animation-duration:8s}
+.login-tech-bokeh{fill:#398cff;fill-opacity:.18;filter:blur(2px);animation:loginTechBokeh 9s ease-in-out infinite alternate}
+.login-tech-bokeh:nth-of-type(2n){animation-delay:-4s;animation-duration:12s}
+@keyframes loginTechFlow{to{stroke-dashoffset:-180}}
+@keyframes loginTechPulse{to{fill-opacity:.18;r:1.5px}}
+@keyframes loginTechWave{to{transform:translateY(-13px);opacity:.7}}
+@keyframes loginTechDrift{to{transform:translate(8px,-16px);opacity:.16}}
+@keyframes loginTechBokeh{to{transform:translateY(16px);fill-opacity:.38}}
+:root[data-theme="light"] .login-tech-pattern{opacity:.4;background:radial-gradient(ellipse at 50% 52%,rgba(0,127,158,.12),transparent 50%),linear-gradient(180deg,#dbe8f0,#eaf1f5 50%,#dce8ef)}
+:root[data-theme="light"] .login-tech-trace{stroke:#007f9e;stroke-opacity:.4}
+:root[data-theme="light"] .login-tech-wave{stroke:#007f9e}
+:root[data-theme="light"] .login-tech-node,:root[data-theme="light"] .login-tech-particle{fill:#007f9e}
+.login-layout{position:relative;z-index:1;width:min(100%,980px);display:flex;align-items:center;justify-content:center;gap:clamp(34px,7vw,100px)}
+.login-card{box-sizing:border-box;width:min(100%,380px);padding:30px;border:1px solid #00f0ff55;border-radius:18px;background:#0a1020;box-shadow:0 0 42px #00d9ff22}
+.login-brand{flex:1;display:flex;flex-direction:column;align-items:center;gap:22px;text-align:center}
+.login-brand img{width:clamp(130px,17vw,205px);height:clamp(130px,17vw,205px);border-radius:50%;object-fit:cover;border:2px solid #d5b45b;box-shadow:0 0 30px #d5b45b55,0 0 55px #00d9ff2a}
+.login-brand strong{color:var(--c);font-size:clamp(24px,3vw,38px);font-weight:850;line-height:1.3;letter-spacing:1.3px;text-shadow:0 0 15px #00f0ff7a}
+:root[data-theme="light"] .login-brand strong{text-shadow:none}
+:root[data-theme="light"] .login-brand img{box-shadow:0 0 25px #66869d30}
+.login-card h1{margin:0 0 6px;color:#e8faff;font-size:22px}
+.login-card p{margin:0 0 20px;color:#91a5b9;font-size:13px}
+.login-card label{display:block;margin:14px 0 6px;color:#b8cce0;font-size:12px}
+.login-card input{width:100%;box-sizing:border-box;padding:11px 12px;border:1px solid #34465c;border-radius:9px;outline:none;background:#070c16;color:#e8faff;font:inherit}
+.login-card input:focus{border-color:var(--c);box-shadow:0 0 0 2px #00f0ff22}
+.password-field{position:relative}
+.password-field input{padding-right:48px}
+.password-toggle{position:absolute;top:50%;right:5px;transform:translateY(-50%);display:grid;place-items:center;width:38px!important;height:36px;margin:0!important;padding:0!important;border:0!important;background:transparent!important;color:#91a5b9!important;box-shadow:none!important;cursor:pointer}
+.password-toggle:hover{color:var(--c)!important}
+.password-toggle svg{width:19px;height:19px}
+.login-card button{width:100%;margin-top:20px;padding:11px}
+#loginMessage{min-height:18px;margin:12px 0 0;color:#ffca75;font-size:12px}
+.login-clock{display:flex;flex-direction:column;align-items:center;gap:10px;margin:0 auto 18px auto;width:100%}
+.login-clock-date{font-size:12px;font-weight:700;letter-spacing:1.2px;color:#bfe8ff;text-transform:uppercase;text-shadow:0 0 12px #00f0ff66}
+.login-clock-display{position:relative;display:flex;align-items:center;justify-content:center;gap:7px;padding:8px 12px;border:1px solid rgba(0,240,255,.7);border-radius:12px;background:linear-gradient(180deg,rgba(8,18,30,.9),rgba(8,18,30,.6));box-shadow:0 0 16px rgba(0,240,255,.18);min-width:220px}
+.login-clock-digit{display:inline-flex;align-items:center;justify-content:center;gap:3px;height:82px;padding:0;border:0;background:none;box-shadow:none;color:#f6fbff;font-size:clamp(38px,4vw,58px);font-weight:800;line-height:1}
+.clock-digit-window{position:relative;display:inline-block;width:.82em;height:1.45em;overflow:hidden;perspective:500px;background:linear-gradient(180deg,#112c46,#0a1b2d);border:1px solid rgba(255,255,255,.08);box-shadow:inset 0 0 12px rgba(255,255,255,.08)}
+.clock-digit-window::after{position:absolute;top:50%;right:0;left:0;height:1px;background:rgba(222,248,255,.72);content:"";pointer-events:none}
+.clock-digit-window:first-child{border-radius:8px 0 0 8px}
+.clock-digit-window:last-child{border-radius:0 8px 8px 0}
+.clock-digit-window:only-child{border-radius:8px}
+.clock-digit-current,.clock-digit-flap{position:absolute;inset:0;display:grid;place-items:center;backface-visibility:hidden;transform-style:preserve-3d;will-change:transform}
+.clock-digit-current{z-index:1}
+.clock-digit-flap{z-index:2;clip-path:inset(0 0 50%);transform-origin:50% 100%;transition:transform .48s cubic-bezier(.22,.7,.25,1)}
+.clock-digit-window.rolling .clock-digit-flap{transform:rotateX(-90deg)}
+.login-clock-separator{font-size:clamp(26px,3vw,40px);font-weight:800;color:#d7faff;opacity:.9}
+@media(max-width:700px){.login-screen{overflow:auto}.login-layout{width:min(100%,420px);flex-direction:column;gap:20px}.login-brand{order:-1;gap:10px}.login-brand img{width:86px;height:86px}.login-brand strong{font-size:19px;letter-spacing:.7px}.login-card{padding:24px}.login-clock-display{min-width:190px;gap:6px;padding:7px 9px}.login-clock-digit{height:54px;font-size:34px}.login-clock-separator{font-size:24px}}
+button{background:#0a1226;color:var(--c);border:1px solid var(--c);border-radius:10px;padding:10px 12px;font-size:13px;box-shadow:0 0 10px #00f0ff55;transition:background-color .18s ease,border-color .18s ease,color .18s ease,transform .18s ease,box-shadow .18s ease}
+button:not(.password-toggle):hover{transform:scale(1.04);background:#10315a;border-color:#168dff;color:#e8faff;box-shadow:0 0 16px #168dff55}
+button.on{background:var(--c);color:#001018}
+#hud{position:absolute;top:calc(env(safe-area-inset-top,0px) + 44px);left:calc(var(--sidebar-width) + 12px);font-size:12px;line-height:1.5;background:#0a122699;border:1px solid #00f0ff44;border-radius:10px;padding:8px 10px}
+#panel{position:absolute;left:calc(var(--sidebar-width) + 10px);right:10px;bottom:calc(env(safe-area-inset-bottom,0px) + 62px);background:#070d1ee8;border:1px solid var(--c);border-radius:14px;padding:10px;display:none;box-shadow:0 0 18px #00f0ff66;max-width:420px;margin:auto}
+#panel .h{display:flex;justify-content:space-between;font-size:13px;margin-bottom:6px}
+#panel canvas{width:100%;border-radius:8px;background:#000;display:block}
+#x{padding:2px 8px}
+#fl{position:absolute;right:10px;top:50%;transform:translateY(-50%);display:flex;flex-direction:column;gap:8px}
+#fl button{padding:8px 10px;font-size:12px}
+#module{position:absolute;z-index:5;inset:0 0 0 var(--sidebar-width);display:none;align-items:center;justify-content:center;background:#05060ff2;text-align:center}
+#module .module-card{max-width:440px;margin:20px;padding:28px;background:#0a1226;border:1px solid #00f0ff55;border-radius:16px;box-shadow:0 0 28px #00f0ff22}
+#module h1{margin:0 0 10px;color:var(--c);font-size:22px}
+#module p{margin:0;color:#9eb4c9;font-size:14px;line-height:1.6}
+#switchView{position:absolute;z-index:4;inset:64px 0 0 var(--sidebar-width);display:none;pointer-events:none;padding:18px 22px;box-sizing:border-box}
+#switchView h1{margin:0;color:#e8faff;font-size:22px;letter-spacing:.5px}
+#switchView p{margin:5px 0 0;color:#91a5b9;font-size:12px}
+#switchView .switch-summary{display:inline-flex;margin-top:12px;padding:7px 10px;border:1px solid #00f0ff44;border-radius:8px;background:#07101dcc;color:#9ceefa;font-size:11px}
+.switch-groups{display:flex;flex-direction:column;gap:10px;margin-top:14px;width:230px;max-height:calc(100% - 190px);overflow-y:auto;pointer-events:auto}
+.switch-rack-menu{min-width:0;padding:10px;border:1px solid #00d9ff44;border-radius:11px;background:#07101de8;box-shadow:0 6px 20px #0005;pointer-events:auto}
+.switch-rack-menu h2{margin:0 0 8px;color:#bcefff;font-size:12px}
+.switch-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.switch-buttons button{padding:7px 5px;border-color:#00d9ff55;border-radius:7px;font-size:10px}
+.switch-buttons button.selected{background:#00d9ff;color:#001018;border-color:#9df8ff}
+.switch-details{position:absolute;right:22px;bottom:18px;width:min(410px,calc(100% - 44px));max-height:34vh;overflow:auto;padding:13px;border:1px solid #00d9ff66;border-radius:12px;background:#07101df2;box-shadow:0 0 22px #00d9ff22;pointer-events:auto}
+.switch-details h2{margin:0;color:#d9f7ff;font-size:14px}
+.switch-details p{margin:4px 0 10px;color:#8098af;font-size:10px}
+.switch-port-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.switch-port{display:flex;align-items:center;gap:6px;padding:6px;border:1px solid #ffffff12;border-radius:6px;background:#0d1828;color:#adbed0;font-size:9px}
+.switch-port::before{content:"";width:7px;height:7px;flex:0 0 7px;border-radius:50%;background:#32ff9a;box-shadow:0 0 8px #32ff9a}
+.switch-port.demo-warning::before{background:#ffbf47;box-shadow:0 0 8px #ffbf47}
+.switch-note{margin-top:8px;color:#71869b;font-size:9px}
+#phoneView{position:absolute;z-index:4;inset:64px 0 0 var(--sidebar-width);display:none;pointer-events:none;padding:18px 22px;box-sizing:border-box}
+#phoneView h1{margin:0;color:#e8faff;font-size:22px;letter-spacing:.5px}
+#phoneView p{margin:5px 0 0;color:#91a5b9;font-size:12px}
+#phoneInfo{position:absolute;z-index:6;left:calc(var(--sidebar-width) + 22px);bottom:22px;display:none;min-width:220px;padding:13px 15px;border:1px solid #00f0ff88;border-radius:11px;background:#07101fee;box-shadow:0 0 18px #00f0ff33;pointer-events:none}
+#phoneInfo strong{display:block;color:var(--c);font-size:13px}
+#phoneInfo span{display:block;margin-top:5px;color:#a8bed2;font-size:11px}
+#dashboard{position:absolute;inset:58px 0 0 var(--sidebar-width);overflow:auto;padding:20px 24px 28px;box-sizing:border-box;background:radial-gradient(ellipse at 85% 0%,#102139 0,transparent 42%),#070a13}
+#usersView{position:absolute;z-index:5;inset:58px 0 0 var(--sidebar-width);display:none;overflow:auto;box-sizing:border-box;padding:24px;background:radial-gradient(ellipse at 85% 0%,#102139 0,transparent 42%),#070a13}
+.users-layout{width:min(100%,1100px);margin:0 auto}
+.users-heading h1{margin:0;color:#e8faff;font-size:24px}
+.users-heading p{margin:6px 0 20px;color:#8399ad;font-size:13px}
+.users-columns{display:grid;grid-template-columns:minmax(280px,.8fr) minmax(0,1.2fr);gap:18px;align-items:start}
+.users-card{padding:18px;border:1px solid #ffffff18;border-radius:14px;background:#0b111e;box-shadow:0 8px 24px #0003}
+.users-card h2{margin:0 0 14px;color:#d9f7ff;font-size:15px}
+.users-card label{display:block;margin:12px 0 6px;color:#a8bed2;font-size:12px}
+.users-card input{width:100%;box-sizing:border-box;padding:10px 11px;border:1px solid #34465c;border-radius:8px;outline:none;background:#070c16;color:#e8faff;font:inherit}
+.users-card input:focus{border-color:var(--c);box-shadow:0 0 0 2px #00f0ff22}
+.users-card input[type=file]{padding:8px;font-size:11px}
+.users-card button{width:100%;margin-top:16px}
+.users-message{min-height:18px;margin:10px 0 0;color:#91a5b9;font-size:12px}
+.users-message.error{color:#ff9d9d}
+.users-list{display:flex;flex-direction:column;gap:9px}
+.user-row{display:flex;align-items:center;gap:10px;padding:10px;border:1px solid #ffffff12;border-radius:9px;background:#0d1523}
+.user-row .user-avatar{width:38px;height:38px;flex-basis:38px}
+.user-row-info{min-width:0}
+.user-row-name{color:#d9f7ff;font-size:13px;font-weight:650}
+.user-row-login{margin-top:3px;color:#8195a9;font-size:11px}
+:root[data-theme="light"] #usersView{background:radial-gradient(ellipse at 85% 0%,#d7eafa 0,transparent 42%),#edf2f7}
+:root[data-theme="light"] .users-heading h1,:root[data-theme="light"] .users-card h2,:root[data-theme="light"] .user-row-name{color:#1b2f45}
+:root[data-theme="light"] .users-heading p,:root[data-theme="light"] .users-message{color:#667c92}
+:root[data-theme="light"] .users-card{background:#f8fafc;border-color:#d4dfe8}
+:root[data-theme="light"] .users-card label{color:#40566c}
+:root[data-theme="light"] .users-card input{background:#fff;color:#1b2f45;border-color:#b8c8d7}
+:root[data-theme="light"] .user-row{background:#edf3f8;border-color:#d8e2eb}
+:root[data-theme="light"] .user-row-login{color:#667c92}
+#camerasView{position:absolute;z-index:5;inset:58px 0 0 var(--sidebar-width);display:none;box-sizing:border-box;padding:16px;background:#070a13;overflow:hidden}
+.camera-workspace{height:100%;display:grid;grid-template-columns:220px minmax(0,1fr);gap:14px;min-height:0}
+.camera-browser{min-height:0;display:flex;flex-direction:column;border:1px solid #00f0ff28;border-radius:12px;background:#0a101d;overflow:hidden}
+.camera-browser h2{margin:0;padding:13px 12px;border-bottom:1px solid #ffffff12;color:#d9f7ff;font-size:13px}
+.camera-browser-list{min-height:0;overflow:auto;padding:8px;display:flex;flex-direction:column;gap:6px}
+.camera-browser-item{display:flex;align-items:center;gap:9px;width:100%;padding:9px;text-align:left;background:#0d1523;border:1px solid #ffffff10;border-radius:8px;box-shadow:none}
+.camera-browser-item:hover,.camera-browser-item.selected{background:#102743;border-color:#168dff88}
+.camera-browser-indicator{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:#738398;box-shadow:0 0 7px #73839855}
+.camera-browser-item[data-online="true"] .camera-browser-indicator{background:#3dff8a;box-shadow:0 0 8px #3dff8a99}
+.camera-browser-label{min-width:0;display:flex;flex-direction:column;gap:3px}
+.camera-browser-label strong{overflow:hidden;color:#cfefff;font-size:11px;text-overflow:ellipsis;white-space:nowrap}
+.camera-browser-label small{color:#8095aa;font-size:9px}
+.camera-screen-area{min-height:0;display:flex;flex-direction:column}
+.camera-screen-header{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:2px 2px 12px}
+.camera-screen-header h1{margin:0;color:#e8faff;font-size:19px}
+.camera-screen-header p{margin:3px 0 0;color:#879caf;font-size:11px}
+.camera-layout-options{display:flex;gap:5px;flex-wrap:wrap}
+.camera-layout-options button{min-width:38px;padding:7px 9px;font-size:11px}
+.camera-layout-options button.selected{background:var(--c);color:#001018}
+.camera-grid{--camera-columns:2;--camera-rows:2;flex:1;min-height:0;display:grid;grid-template-columns:repeat(var(--camera-columns),minmax(0,1fr));grid-template-rows:repeat(var(--camera-rows),minmax(0,1fr));gap:9px;overflow:auto}
+.camera-tile{position:relative;min-width:0;min-height:0;overflow:hidden;border:1px solid #ffffff20;border-radius:9px;background:#03070d;box-shadow:0 4px 14px #0005}
+.camera-tile.selected{border-color:#00d9ff;box-shadow:0 0 0 1px #00d9ff66,0 0 14px #00d9ff30}
+.camera-tile img{width:100%;height:100%;display:block;object-fit:contain;background:#03070d}
+.camera-tile-header{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:6px;padding:7px 8px;background:linear-gradient(#03070ddb,transparent);color:#e5f7ff;font-size:10px;text-shadow:0 1px 3px #000}
+.camera-tile-status{display:flex;align-items:center;gap:5px;white-space:nowrap;color:#c2d2df;font-size:9px}
+.camera-tile-status::before{content:"";width:6px;height:6px;border-radius:50%;background:#8494a4}
+.camera-tile[data-online="true"] .camera-tile-status::before{background:#3dff8a;box-shadow:0 0 6px #3dff8a}
+.camera-empty{display:grid;place-items:center;align-content:center;gap:7px;color:#77899c;text-align:center;font-size:11px}
+.camera-empty strong{color:#9aabba;font-size:13px}
+.camera-empty span{font-size:10px}
+.camera-view-message{min-height:16px;margin:9px 2px 0;color:#8399ad;font-size:10px}
+:root[data-theme="light"] #camerasView{background:#edf2f7}
+:root[data-theme="light"] .camera-browser{background:#f8fafc;border-color:#cad8e5}
+:root[data-theme="light"] .camera-browser h2,:root[data-theme="light"] .camera-screen-header h1{color:#1b2f45}
+:root[data-theme="light"] .camera-browser-item{background:#edf3f8;border-color:#d8e2eb}
+:root[data-theme="light"] .camera-browser-item:hover,:root[data-theme="light"] .camera-browser-item.selected{background:#e0edfa}
+:root[data-theme="light"] .camera-browser-label strong{color:#243b52}
+:root[data-theme="light"] .camera-screen-header p,:root[data-theme="light"] .camera-view-message{color:#667c92}
+:root[data-theme="light"] .camera-tile{background:#dce4ec;border-color:#bac8d6}
+@media(max-width:850px){#camerasView{padding:10px}.camera-workspace{grid-template-columns:170px minmax(0,1fr);gap:8px}.camera-grid{gap:6px}.camera-screen-header h1{font-size:16px}}
+@media(max-width:600px){#camerasView{inset:58px 0 0 var(--sidebar-width);padding:7px}.camera-workspace{grid-template-columns:112px minmax(0,1fr);gap:6px}.camera-browser h2{padding:9px 7px;font-size:11px}.camera-browser-list{padding:5px}.camera-browser-item{gap:5px;padding:7px 5px}.camera-browser-label strong{font-size:9px}.camera-browser-label small{font-size:8px}.camera-screen-header{align-items:flex-start;flex-direction:column;padding-bottom:7px}.camera-screen-header h1{font-size:14px}.camera-screen-header p{font-size:9px}.camera-layout-options button{min-width:32px;padding:5px 6px;font-size:9px}.camera-grid{gap:4px}.camera-tile-header{padding:4px;font-size:8px}.camera-tile-status{font-size:7px}.camera-tile-status::before{width:5px;height:5px}.camera-empty strong{font-size:10px}.camera-empty span{font-size:8px}}
+.dash-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:20px}
+.dash-heading h1{margin:0;color:#e8faff;font-size:24px}
+.dash-heading p{margin:5px 0 0;color:#8399ad;font-size:13px}
+.demo-badge,.status-badge{display:inline-flex;align-items:center;gap:7px;padding:6px 10px;border:1px solid #53667c66;border-radius:20px;color:#a8bed2;background:#111a2a;font-size:11px;white-space:nowrap}
+.demo-badge:before{content:"";width:7px;height:7px;border-radius:50%;background:#ffbf47}
+.metric-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.metric{min-height:110px;padding:16px;border:1px solid #ffffff12;border-radius:13px;background:linear-gradient(145deg,#10192a,#0a0f1b);box-shadow:0 8px 22px #0003;transition:background .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.metric:hover,.dash-card:hover,.floor-row:hover,.camera-row:hover,#module .module-card:hover{transform:scale(1.02);border-color:#168dff88;box-shadow:0 10px 26px #087bff25,0 0 14px #168dff22}
+.metric:hover{background:linear-gradient(145deg,#102440,#0b1424)}
+.metric-top{display:flex;justify-content:space-between;align-items:center;color:#91a5b9;font-size:12px}
+.metric-icon{display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#00f0ff14;color:var(--c);font-size:15px}
+.metric-value{margin-top:12px;color:#edfaff;font-size:28px;font-weight:750;line-height:1}
+.metric-note{margin-top:7px;color:#72869a;font-size:11px}
+.metric.waiting .metric-value{color:#8c9caf}
+.dash-columns{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:14px;margin-top:16px}
+.dash-card{border:1px solid #ffffff12;border-radius:13px;background:#0b111e;padding:16px;transition:background-color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.dash-card h2{margin:0;color:#e4f6ff;font-size:14px}
+.dash-card .sub{margin:4px 0 14px;color:#71869b;font-size:11px}
+.floor-list,.camera-list{display:flex;flex-direction:column;gap:10px}
+.floor-row,.camera-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:11px 12px;border:1px solid #ffffff0d;border-radius:9px;background:#0d1523;transition:background-color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.floor-row:hover,.camera-row:hover{background:#10223a}
+.switch-summary{transition:background-color .18s ease,border-color .18s ease,transform .18s ease,box-shadow .18s ease}
+.switch-summary:hover{transform:scale(1.025);background:#0d2441;border-color:#168dff99;box-shadow:0 0 14px #168dff2e}
+.floor-name,.camera-name{color:#cde4f3;font-size:12px;font-weight:600}
+.floor-detail,.camera-detail{margin-top:3px;color:#71869b;font-size:10px}
+.status-badge{padding:5px 8px;font-size:10px}
+.status-badge.pending{border-color:#ffbf4744;color:#ffcf70;background:#ffbf470d}
+.notice{margin-top:14px;padding:11px 12px;border-left:2px solid #ffbf47;border-radius:4px;background:#ffbf470a;color:#9badbf;font-size:11px;line-height:1.5}
+@media(max-width:850px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.dash-columns{grid-template-columns:1fr}.switch-groups{width:205px;max-height:calc(100% - 190px)}.switch-rack-menu{padding:8px}.switch-buttons{grid-template-columns:repeat(2,minmax(0,1fr))}.switch-details{max-height:30vh}}
+@media(max-width:850px){.users-columns{grid-template-columns:1fr}.users-card{padding:14px}}
+@media(max-width:640px){#dashboard{padding:16px 12px 24px}.dash-heading h1{font-size:20px}.dash-heading{align-items:center}.demo-badge{font-size:10px}.metric{min-height:100px;padding:13px}.metric-value{font-size:24px}}
+@media(max-width:640px){:root{--sidebar-width:174px}.sidebar{padding:14px 8px}.brand{gap:7px;font-size:10px}.brand img{width:44px;height:44px;flex-basis:44px}.nav button{gap:9px;padding:10px 8px;font-size:12px}#fl{right:6px}#fl button{padding:7px 8px;font-size:11px}}
+@media(prefers-reduced-motion:reduce){.nav button,button,.metric,.dash-card,.floor-row,.camera-row,.switch-summary{transition:none}.login-tech-trace,.login-tech-wave,.login-tech-mesh-group,.login-tech-node,.login-tech-particle,.login-tech-bokeh{animation:none}}
+</style></head><body class="locked dashboard-active">
+<section id="loginScreen" class="login-screen" aria-label="Administrator login" data-i18n-aria="auth.screen">
+  <div class="login-tech-pattern" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="none">
+      <circle class="login-tech-bokeh" cx="72" cy="115" r="13"/>
+      <circle class="login-tech-bokeh" cx="182" cy="70" r="8"/>
+      <circle class="login-tech-bokeh" cx="315" cy="155" r="12"/>
+      <circle class="login-tech-bokeh" cx="462" cy="92" r="7"/>
+      <circle class="login-tech-bokeh" cx="590" cy="130" r="11"/>
+      <circle class="login-tech-bokeh" cx="748" cy="78" r="8"/>
+      <circle class="login-tech-bokeh" cx="885" cy="150" r="14"/>
+      <circle class="login-tech-bokeh" cx="1018" cy="88" r="9"/>
+      <circle class="login-tech-bokeh" cx="1168" cy="132" r="12"/>
+      <circle class="login-tech-bokeh" cx="1328" cy="70" r="8"/>
+      <circle class="login-tech-bokeh" cx="230" cy="265" r="7"/>
+      <circle class="login-tech-bokeh" cx="535" cy="230" r="9"/>
+      <circle class="login-tech-bokeh" cx="962" cy="255" r="8"/>
+      <circle class="login-tech-bokeh" cx="1245" cy="220" r="10"/>
+      <path class="login-tech-wave" d="M0 490 C150 455 210 570 355 520 S570 390 715 450 S950 535 1080 465 S1280 400 1440 470"/>
+      <g class="login-tech-mesh-group">
+        <path class="login-tech-mesh" d="M0 560 L90 500 L180 550 L270 470 L360 525 L450 455 L540 505 L630 425 L720 485 L810 410 L900 470 L990 420 L1080 490 L1170 430 L1260 500 L1350 445 L1440 510"/>
+        <path class="login-tech-mesh" d="M0 650 L90 590 L180 640 L270 560 L360 615 L450 545 L540 595 L630 515 L720 575 L810 500 L900 560 L990 510 L1080 580 L1170 520 L1260 590 L1350 535 L1440 600"/>
+        <path class="login-tech-mesh" d="M0 740 L90 680 L180 730 L270 650 L360 705 L450 635 L540 685 L630 605 L720 665 L810 590 L900 650 L990 600 L1080 670 L1170 610 L1260 680 L1350 625 L1440 690"/>
+        <path class="login-tech-mesh" d="M90 500 L90 590 L180 550 L180 640 L270 470 L270 560 L360 525 L360 615 L450 455 L450 545 L540 505 L540 595 L630 425 L630 515 L720 485 L720 575 L810 410 L810 500 L900 470 L900 560 L990 420 L990 510 L1080 490 L1080 580 L1170 430 L1170 520 L1260 500 L1260 590 L1350 445 L1350 535"/>
+        <path class="login-tech-mesh" d="M0 560 L90 590 L180 550 L270 560 L360 525 L450 545 L540 505 L630 515 L720 485 L810 500 L900 470 L990 510 L1080 490 L1170 520 L1260 500 L1350 535 L1440 510"/>
+        <path class="login-tech-mesh" d="M0 650 L90 590 L180 640 L270 560 L360 615 L450 545 L540 595 L630 515 L720 575 L810 500 L900 560 L990 510 L1080 580 L1170 520 L1260 590 L1350 535 L1440 600"/>
+        <path class="login-tech-mesh" d="M0 740 L90 680 L180 730 L270 650 L360 705 L450 635 L540 685 L630 605 L720 665 L810 590 L900 650 L990 600 L1080 670 L1170 610 L1260 680 L1350 625 L1440 690"/>
+      </g>
+      <path class="login-tech-trace" d="M0 500 L95 470 L180 525 L270 490 L355 535 L445 460 L535 485 L625 405 L715 445 L800 390 L890 470 L980 425 L1070 475 L1160 415 L1250 455 L1340 420 L1440 485"/>
+      <path class="login-tech-trace" d="M0 515 L95 470 L180 555 L270 490 L355 535 L445 575 L535 485 L625 535 L715 445 L800 520 L890 470 L980 560 L1070 475 L1160 545 L1250 455 L1340 520 L1440 485"/>
+      <path class="login-tech-trace" d="M95 470 L130 410 L180 525 L220 590 L270 490 L310 430 L355 535 L400 600 L445 460 L490 405 L535 485 L580 570 L625 405 L670 370 L715 445 L755 565 L800 390 L845 360 L890 470 L935 585 L980 425 L1025 380 L1070 475 L1115 575 L1160 415 L1205 370 L1250 455 L1295 570 L1340 420"/>
+      <path class="login-tech-trace" d="M0 485 Q180 420 355 515 T715 430 T1070 460 T1440 450"/>
+      <circle class="login-tech-node" cx="95" cy="470" r="2.5"/>
+      <circle class="login-tech-node" cx="180" cy="525" r="2"/>
+      <circle class="login-tech-node" cx="270" cy="490" r="2.5"/>
+      <circle class="login-tech-node" cx="355" cy="535" r="2"/>
+      <circle class="login-tech-node" cx="445" cy="460" r="3"/>
+      <circle class="login-tech-node" cx="535" cy="485" r="2"/>
+      <circle class="login-tech-node" cx="625" cy="405" r="3"/>
+      <circle class="login-tech-node" cx="715" cy="445" r="2.5"/>
+      <circle class="login-tech-node" cx="800" cy="390" r="3"/>
+      <circle class="login-tech-node" cx="890" cy="470" r="2.5"/>
+      <circle class="login-tech-node" cx="980" cy="425" r="3"/>
+      <circle class="login-tech-node" cx="1070" cy="475" r="2"/>
+      <circle class="login-tech-node" cx="1160" cy="415" r="3"/>
+      <circle class="login-tech-node" cx="1250" cy="455" r="2.5"/>
+      <circle class="login-tech-node" cx="1340" cy="420" r="2"/>
+      <circle class="login-tech-particle" cx="140" cy="390" r="1.5"/>
+      <circle class="login-tech-particle" cx="235" cy="600" r="1.4"/>
+      <circle class="login-tech-particle" cx="390" cy="395" r="1.2"/>
+      <circle class="login-tech-particle" cx="505" cy="620" r="1.5"/>
+      <circle class="login-tech-particle" cx="675" cy="335" r="1.3"/>
+      <circle class="login-tech-particle" cx="760" cy="615" r="1.4"/>
+      <circle class="login-tech-particle" cx="925" cy="345" r="1.5"/>
+      <circle class="login-tech-particle" cx="1035" cy="625" r="1.2"/>
+      <circle class="login-tech-particle" cx="1195" cy="330" r="1.4"/>
+      <circle class="login-tech-particle" cx="1300" cy="610" r="1.5"/>
+      <circle class="login-tech-particle" cx="570" cy="300" r="1"/>
+      <circle class="login-tech-particle" cx="1110" cy="300" r="1"/>
+    </svg>
+    <canvas id="loginSnow" class="login-snow" aria-hidden="true"></canvas>
+  </div>
+  <div class="login-layout">
+    <form id="loginForm" class="login-card">
+      <h1 data-i18n="auth.title">Tizimga kirish</h1>
+      <p data-i18n="auth.subtitle">Davom etish uchun administrator login va parolini kiriting.</p>
+      <label for="loginUsername" data-i18n="auth.username">Login</label>
+      <input id="loginUsername" name="username" autocomplete="username" required maxlength="64">
+      <label for="loginPassword" data-i18n="auth.password">Parol</label>
+      <div class="password-field">
+        <input id="loginPassword" name="password" type="password" autocomplete="current-password" required maxlength="1024">
+        <button id="togglePassword" class="password-toggle" type="button" aria-label="Parolni ko'rsatish" aria-pressed="false" title="Parolni ko'rsatish" data-i18n-aria="auth.showPassword" data-i18n-title="auth.showPassword">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path>
+            <circle cx="12" cy="12" r="3"></circle>
+          </svg>
+        </button>
+      </div>
+      <button id="loginSubmit" type="submit" data-i18n="auth.login">Kirish</button>
+      <div id="loginMessage" role="status" aria-live="polite"></div>
+    </form>
+    <div class="login-brand" aria-hidden="true">
+      <img src="assets/department-logo.png" alt="">
+      <strong>QÖRIQLAŞ<br>DEPARTAMENTI</strong>
+      <div class="login-clock" aria-live="polite" aria-label="Joriy vaqt">
+        <div id="loginClockDate" class="login-clock-date">-</div>
+        <div class="login-clock-display" role="timer">
+          <span id="loginClockHour" class="login-clock-digit">00</span>
+          <span class="login-clock-separator">:</span>
+          <span id="loginClockMinute" class="login-clock-digit">00</span>
+          <span class="login-clock-separator">:</span>
+          <span id="loginClockSecond" class="login-clock-digit">00</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<aside class="sidebar">
+  <div class="brand"><img src="assets/department-logo.png" alt="Qöriqlash departamenti logotipi"><span>QÖRIQLAŞ<br>DEPARTAMENTI</span></div>
+  <div class="nav-title" data-i18n="nav.menu">Asosiy menyu</div>
+  <nav class="nav" aria-label="Asosiy menyu" data-i18n-aria="nav.menu">
+    <button type="button" class="on" data-page="Bosh sahifa" aria-current="page"><span class="nav-icon">⌂</span><span data-i18n="nav.home">Bosh sahifa</span></button>
+    <button type="button" data-page="Kameralar"><span class="nav-icon">◉</span><span data-i18n="nav.cameras">Kameralar</span></button>
+    <button type="button" data-page="Tarmoqlar"><span class="nav-icon">⌁</span><span data-i18n="nav.networks">Tarmoqlar</span></button>
+    <button type="button" data-page="Telefonlar"><span class="nav-icon">▯</span><span data-i18n="nav.phones">Telefonlar</span></button>
+    <button type="button" data-page="Switch"><span class="nav-icon">⇄</span><span data-i18n="nav.switches">SERVER</span></button>
+    <button type="button" data-page="Eshiklar"><span class="nav-icon">▣</span><span data-i18n="nav.doors">Xonalar</span></button>
+    <button id="usersNav" type="button" data-page="Foydalanuvchilar" hidden><span class="nav-icon">♙</span><span data-i18n="nav.users">Foydalanuvchilar</span></button>
+  </nav>
+  <nav class="nav nav-bottom" aria-label="Ko'rinishlar" data-i18n-aria="nav.views">
+    <button type="button" data-page="Neon"><span class="nav-icon">⬡</span><span data-i18n="nav.neon">Neon</span></button>
+    <button type="button" data-page="3D ko'rinish"><span class="nav-icon">▰</span><span data-i18n="nav.view3d">3D ko'rinish</span></button>
+  </nav>
+</aside>
+<div id="app"></div>
+<div class="bar"><b>QÖRIQLAŞ DEPARTAMENTI</b><span class="live">● LIVE</span><div class="preferences"><label for="languageSelect" data-i18n="settings.language">Til</label><select id="languageSelect" aria-label="Til" data-i18n-aria="settings.language"><option value="uz">O‘zbekcha</option><option value="ru">Русский</option></select><button id="themeToggle" type="button" aria-pressed="false"></button></div><div class="user-profile"><div id="userAvatarFallback" class="user-avatar user-avatar-fallback" aria-hidden="true">?</div><img id="userAvatar" class="user-avatar" alt="" hidden><span id="userDisplayName" class="user-name"></span><button id="logoutBtn" class="logout-icon" type="button" aria-label="Chiqish" title="Chiqish" data-i18n-aria="auth.logout" data-i18n-title="auth.logout">↪</button></div></div>
+<main id="dashboard" aria-label="Bosh sahifa dashboard" data-i18n-aria="nav.home">
+  <header class="dash-heading">
+    <div><h1 data-i18n="nav.home">Bosh sahifa</h1><p data-i18n="dashboard.subtitle">Bino va qurilmalar holati haqida umumiy ma'lumot</p></div>
+    <span class="demo-badge" data-i18n="dashboard.demo">Demo ma'lumotlar</span>
+  </header>
+  <section class="metric-grid" aria-label="Asosiy ko'rsatkichlar" data-i18n-aria="dashboard.metrics">
+    <article class="metric"><div class="metric-top"><span data-i18n="dashboard.floors">Bino qavatlari</span><span class="metric-icon">▤</span></div><div class="metric-value" id="floorCount">3</div><div class="metric-note" data-i18n="dashboard.floorNote">Monitoring modelidagi qavatlar</div></article>
+    <article class="metric"><div class="metric-top"><span data-i18n="dashboard.rooms">Jami xonalar</span><span class="metric-icon">▦</span></div><div class="metric-value" id="roomCount">42</div><div class="metric-note" data-i18n="dashboard.roomNote">3D chizma bo'yicha hisoblangan</div></article>
+    <article class="metric"><div class="metric-top"><span data-i18n="dashboard.cameras">Kameralar ro'yxatda</span><span class="metric-icon">◉</span></div><div class="metric-value" id="cameraCount">6</div><div class="metric-note" data-i18n="dashboard.cameraNote">Kamera nuqtalari · online holati noma'lum</div></article>
+    <article class="metric waiting"><div class="metric-top"><span data-i18n="dashboard.activePorts">Ishlayotgan xona portlari</span><span class="metric-icon">⌁</span></div><div class="metric-value" id="activePorts">—</div><div class="metric-note" data-i18n="dashboard.activePortsNote">Switch telemetriyasi ulanmagan</div></article>
+    <article class="metric waiting"><div class="metric-top"><span data-i18n="dashboard.problemPorts">Muammoli switch portlari</span><span class="metric-icon">⇄</span></div><div class="metric-value" id="problemPorts">—</div><div class="metric-note" data-i18n="dashboard.problemPortsNote">Port holati backenddan kutilmoqda</div></article>
+    <article class="metric waiting"><div class="metric-top"><span data-i18n="dashboard.offlineCameras">Ishlamayotgan kameralar</span><span class="metric-icon">◉</span></div><div class="metric-value" id="offlineCameras">—</div><div class="metric-note" data-i18n="dashboard.offlineCamerasNote">Kamera holati backenddan kutilmoqda</div></article>
+  </section>
+  <section class="dash-columns">
+    <article class="dash-card">
+      <h2 data-i18n="dashboard.floorRooms">3-qavat bo'yicha xonalar</h2><p class="sub" data-i18n="dashboard.floorRoomsSub">3D modeldagi xonalar soni</p>
+      <div class="floor-list" id="floorList"></div>
+    </article>
+    <article class="dash-card">
+      <h2 data-i18n="dashboard.cameraStatus">Kameralar holati</h2><p class="sub" data-i18n="dashboard.cameraStatusSub">Ro'yxatdagi kameralar · ulanish holati aniqlanmagan</p>
+      <div class="camera-list" id="cameraList"></div>
+    </article>
+  </section>
+  <div class="notice" data-i18n="dashboard.notice">Portlar, switch nosozliklari va kameralar online/offline holatini aniq ko'rsatish uchun qurilmalardan telemetriya olib backendga ulash kerak. Hozirgi raqamlar faqat 3D model va demo ro'yxatiga asoslangan.</div>
+</main>
+<section id="usersView" aria-labelledby="usersTitle">
+  <div class="users-layout">
+    <header class="users-heading">
+      <h1 id="usersTitle" data-i18n="users.title">Foydalanuvchilar</h1>
+      <p data-i18n="users.subtitle">Yangi foydalanuvchi qo‘shish faqat administrator uchun mavjud.</p>
+    </header>
+    <div class="users-columns">
+      <form id="createUserForm" class="users-card">
+        <h2 data-i18n="users.addTitle">Yangi foydalanuvchi</h2>
+        <label for="newUserName" data-i18n="users.name">Ism-familiya</label>
+        <input id="newUserName" name="display_name" required maxlength="100" autocomplete="name">
+        <label for="newUserLogin" data-i18n="users.username">Login</label>
+        <input id="newUserLogin" name="username" required minlength="3" maxlength="64" pattern="[A-Za-z0-9._\-]+" autocomplete="username">
+        <label for="newUserPassword" data-i18n="users.password">Parol (kamida 10 belgi)</label>
+        <input id="newUserPassword" name="password" type="password" required minlength="10" maxlength="1024" autocomplete="new-password">
+        <label for="newUserAvatar" data-i18n="users.photo">Foydalanuvchi rasmi (ixtiyoriy)</label>
+        <input id="newUserAvatar" name="avatar" type="file" accept="image/jpeg,image/png,image/webp">
+        <button id="createUserButton" type="submit" data-i18n="users.create">Foydalanuvchi qo‘shish</button>
+        <div id="usersMessage" class="users-message" role="status" aria-live="polite"></div>
+      </form>
+      <section class="users-card" aria-labelledby="usersListTitle">
+        <h2 id="usersListTitle" data-i18n="users.list">Tizim foydalanuvchilari</h2>
+        <div id="usersList" class="users-list"></div>
+      </section>
+    </div>
+  </div>
+</section>
+<section id="camerasView" aria-labelledby="cameraViewTitle">
+  <div class="camera-workspace">
+    <aside class="camera-browser">
+      <h2 data-i18n="camera.listTitle">Kameralar ro‘yxati</h2>
+      <div id="cameraBrowserList" class="camera-browser-list"></div>
+    </aside>
+    <div class="camera-screen-area">
+      <header class="camera-screen-header">
+        <div>
+          <h1 id="cameraViewTitle" data-i18n="camera.viewTitle">Kameralarni kuzatish</h1>
+          <p data-i18n="camera.layoutHint">Ko‘rinishdagi oynalar sonini tanlang</p>
+        </div>
+        <div class="camera-layout-options" role="group" aria-label="Kamera joylashuvi" data-i18n-aria="camera.layout">
+          <button type="button" data-camera-layout="4" class="selected" aria-pressed="true">4</button>
+          <button type="button" data-camera-layout="8" aria-pressed="false">8</button>
+          <button type="button" data-camera-layout="12" aria-pressed="false">12</button>
+          <button type="button" data-camera-layout="36" aria-pressed="false">36</button>
+        </div>
+      </header>
+      <div id="cameraGrid" class="camera-grid" aria-live="polite"></div>
+      <div id="cameraViewMessage" class="camera-view-message" role="status" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+<div id="panel"><div class="h"><span id="pt">Kamera</span><button id="x">✕</button></div><canvas id="feed" width="320" height="180"></canvas><div id="pi" style="font-size:12px;margin-top:6px"></div></div>
+<div id="module" role="status" aria-live="polite"><div class="module-card"><h1 id="moduleTitle"></h1><p data-i18n="module.unavailable">Bu bo'lim hozircha backend ma'lumotlariga ulanmagan.</p></div></div>
+<section id="switchView" aria-label="Server xonasi switchlari" data-i18n-aria="switch.title">
+  <h1 data-i18n="switch.title">Server xonasi · Switchlar</h1>
+  <p data-i18n="switch.subtitle">Server shkaflari va tarmoq uskunalari 3D ko'rinishi</p>
+  <div class="switch-summary" data-i18n="switch.summary">3 ta server shkafi&nbsp; · &nbsp;15 ta switch&nbsp; · &nbsp;Port indikatorlari faol</div>
+  <div id="switchGroups" class="switch-groups" aria-label="Server shkaflari va switchlar" data-i18n-aria="switch.racks"></div>
+  <aside id="switchDetails" class="switch-details" aria-live="polite"></aside>
+</section>
+<section id="phoneView" aria-label="Xonalardagi telefonlar" data-i18n-aria="phones.title">
+  <h1 data-i18n="phones.title">Telefonlar · Xonalar</h1>
+  <p data-i18n="phones.subtitle">Xonalarga joylashtirilgan telefonlarning neon 3D ko'rinishi</p>
+  <div class="switch-summary" data-i18n="phones.summary">42 ta xona&nbsp; · &nbsp;Har xonada 1 ta demo telefon&nbsp; · &nbsp;Ma'lumotni ko'rish uchun qurilmani bosing</div>
+</section>
+<div id="phoneInfo" role="status" aria-live="polite"><strong id="phoneRoom"></strong><span data-i18n="phones.demoDevice">Telefon · Demo qurilma</span></div>
+<div id="fl"><button data-k="-1" class="on" data-i18n="floors.all">Hammasi</button><button data-k="2" data-i18n="floors.third">3-qavat</button><button data-k="1" data-i18n="floors.second">2-qavat</button><button data-k="0" data-i18n="floors.first">1-qavat</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const text={
+  uz:{
+    "nav.menu":"Asosiy menyu","nav.views":"Ko‘rinishlar","nav.home":"Bosh sahifa","nav.sections":"Bo‘limlar","nav.cameras":"Kameralar","nav.networks":"Tarmoqlar","nav.phones":"Telefonlar","nav.switches":"SERVER","nav.doors":"Xonalar","nav.users":"Foydalanuvchilar","nav.neon":"Neon","nav.view3d":"3D ko‘rinish",
+    "settings.language":"Til","settings.theme":"Mavzu:","theme.light":"☀️ Kun","theme.dark":"🌙 Tun",
+    "auth.screen":"Tizimga kirish","auth.title":"Tizimga kirish","auth.subtitle":"Davom etish uchun login va parolingizni kiriting.","auth.username":"Login","auth.password":"Parol","auth.login":"Kirish","auth.logout":"Chiqish","auth.showPassword":"Parolni ko‘rsatish","auth.hidePassword":"Parolni yashirish","auth.enterCredentials":"Kirish uchun login va parolingizni kiriting.","auth.backendDown":"Backend ishga tushmagan. Avval backendni ishga tushiring, so‘ng qayta urinib ko‘ring.","auth.checking":"Tekshirilmoqda...","auth.loginFailed":"Login amalga oshmadi","auth.connectionFailed":"Backendga ulanib bo‘lmadi. Backendni tekshiring.","auth.loggedOut":"Tizimdan chiqdingiz.","auth.connectionLost":"Backend bilan aloqa uzildi. Qayta kirish uchun backendni tekshiring.","auth.sessionExpired":"Sessiya tugadi. Qayta kiring.",
+    "users.title":"Foydalanuvchilar","users.subtitle":"Yangi foydalanuvchi qo‘shish faqat administrator uchun mavjud.","users.addTitle":"Yangi foydalanuvchi qo‘shish","users.name":"Ism-familiya","users.username":"Login","users.password":"Parol (kamida 10 belgi)","users.photo":"Foydalanuvchi rasmi (ixtiyoriy)","users.create":"Foydalanuvchi qo‘shish","users.creating":"Foydalanuvchi yaratilmoqda...","users.created":"Foydalanuvchi muvaffaqiyatli qo‘shildi.","users.list":"Tizim foydalanuvchilari","users.admin":"Administrator","users.member":"Foydalanuvchi","users.loadFailed":"Foydalanuvchilar ro‘yxatini yuklab bo‘lmadi.","users.listRefreshFailed":"Ro‘yxat yangilanmadi; sahifani qayta oching.","users.connectionFailed":"Serverga ulanib bo‘lmadi. Qayta urinib ko‘ring.","users.duplicate":"Bu login allaqachon ishlatilmoqda.","users.avatarType":"Rasm JPG, PNG yoki WebP formatida bo‘lishi kerak.","users.avatarTooLarge":"Rasm hajmi 5 MB dan oshmasligi kerak.","users.invalid":"Ma’lumotlarni tekshiring. Login 3–64 belgi, parol kamida 10 belgi bo‘lishi kerak.","users.forbidden":"Foydalanuvchi qo‘shish uchun administrator huquqi kerak.","users.noUsers":"Hozircha foydalanuvchilar yo‘q.",
+    "dashboard.subtitle":"Bino va qurilmalar holati haqida umumiy ma’lumot","dashboard.demo":"Demo ma’lumotlar","dashboard.metrics":"Asosiy ko‘rsatkichlar","dashboard.floors":"Bino qavatlari","dashboard.floorNote":"Monitoring modelidagi qavatlar","dashboard.rooms":"Jami xonalar","dashboard.roomNote":"3D chizma bo‘yicha hisoblangan","dashboard.cameras":"Kameralar ro‘yxatda","dashboard.cameraNote":"Kamera nuqtalari · online holati noma’lum","dashboard.activePorts":"Ishlayotgan xona portlari","dashboard.activePortsNote":"Switch telemetriyasi ulanmagan","dashboard.problemPorts":"Muammoli switch portlari","dashboard.problemPortsNote":"Port holati backenddan kutilmoqda","dashboard.offlineCameras":"Ishlamayotgan kameralar","dashboard.offlineCamerasNote":"Kamera holati backenddan kutilmoqda","dashboard.floorRooms":"3-qavat bo‘yicha xonalar","dashboard.floorRoomsSub":"3D modeldagi xonalar soni","dashboard.cameraStatus":"Kameralar holati","dashboard.cameraStatusSub":"Ro‘yxatdagi kameralar · ulanish holati aniqlanmagan","dashboard.notice":"Portlar, switch nosozliklari va kameralar online/offline holatini aniq ko‘rsatish uchun qurilmalardan telemetriya olib backendga ulash kerak. Hozirgi raqamlar faqat 3D model va demo ro‘yxatiga asoslangan.",
+    "switch.title":"Server xonasi · Switchlar","switch.subtitle":"Server shkaflari va tarmoq uskunalari 3D ko‘rinishi","switch.summary":"3 ta server shkafi&nbsp; · &nbsp;15 ta switch&nbsp; · &nbsp;Port indikatorlari faol","switch.racks":"Server shkaflari va switchlar","switch.rack":"Server shkafi","switch.unit":"-server shkafi","switch.position":"-switch","switch.demo":"demo holati","switch.port":"Port","switch.warning":"Ogohlantirish","switch.active":"Faol","switch.note":"Port holatlari namuna sifatida ko‘rsatilgan; real switch telemetriyasi ulanmagan.",
+    "phones.title":"Telefonlar · Xonalar","phones.subtitle":"Xonalarga joylashtirilgan telefonlarning neon 3D ko‘rinishi","phones.summary":"42 ta xona&nbsp; · &nbsp;Har xonada 1 ta demo telefon&nbsp; · &nbsp;Ma’lumotni ko‘rish uchun qurilmani bosing","phones.demoDevice":"Telefon · Demo qurilma","phones.room":"xona",
+    "floors.all":"Hammasi","floors.first":"1-qavat","floors.second":"2-qavat","floors.third":"3-qavat","floor.detail":"3D modeldagi xonalar","floor.rooms":"xona",
+    "camera.connectionUnknown":"Ulanish holati backenddan olinmagan","camera.unknown":"Noma’lum","camera.entrance":"Kirish (rotunda, 1-qavat)","camera.mainCorridor":"Asosiy yo‘lak (1-qavat)","camera.wingCorridor":"Qanot yo‘lagi (2-qavat)","camera.office":"Ofis (2-qavat)","camera.hall":"Zal (3-qavat)","camera.backyard":"Orqa hovli","camera.listTitle":"Kameralar ro‘yxati","camera.viewTitle":"Kameralarni kuzatish","camera.layoutHint":"Ko‘rinishdagi oynalar sonini tanlang","camera.layout":"Kamera joylashuvi","camera.live":"Jonli tasvir","camera.offline":"Signal yo‘q","camera.tileEmpty":"Bo‘sh oyna","camera.waiting":"Kamera signali kutilmoqda","camera.statusCount":"Ulangan: {online} / {total}","camera.statusUnavailable":"Kamera holatini olish uchun backend bilan aloqa yo‘q.","camera.open":"Kamerani ko‘rish",
+    "module.unavailable":"Bu bo‘lim hozircha backend ma’lumotlariga ulanmagan.","feed.people":"Odamlar","feed.personDetected":"Shaxs aniqlandi: Aziz","feed.normal":"Oddiy kuzatuv","feed.faceId":"ID: Aziz (97%)"
+  },
+  ru:{
+    "nav.menu":"Главное меню","nav.views":"Виды","nav.home":"Главная","nav.sections":"Отделы","nav.cameras":"Камеры","nav.networks":"Сети","nav.phones":"Телефоны","nav.switches":"СЕРВЕР","nav.doors":"Помещения","nav.users":"Пользователи","nav.neon":"Неон","nav.view3d":"3D-вид",
+    "settings.language":"Язык","settings.theme":"Тема:","theme.light":"☀️ День","theme.dark":"🌙 Ночь",
+    "auth.screen":"Вход в систему","auth.title":"Вход в систему","auth.subtitle":"Введите свой логин и пароль для продолжения.","auth.username":"Логин","auth.password":"Пароль","auth.login":"Войти","auth.logout":"Выйти","auth.showPassword":"Показать пароль","auth.hidePassword":"Скрыть пароль","auth.enterCredentials":"Введите логин и пароль для входа.","auth.backendDown":"Сервер не запущен. Запустите сервер и попробуйте снова.","auth.checking":"Проверка...","auth.loginFailed":"Не удалось войти","auth.connectionFailed":"Не удалось подключиться к серверу. Проверьте его работу.","auth.loggedOut":"Вы вышли из системы.","auth.connectionLost":"Связь с сервером потеряна. Проверьте сервер перед повторным входом.","auth.sessionExpired":"Сессия истекла. Войдите снова.",
+    "users.title":"Пользователи","users.subtitle":"Добавлять пользователей может только администратор.","users.addTitle":"Добавить пользователя","users.name":"Имя и фамилия","users.username":"Логин","users.password":"Пароль (не менее 10 символов)","users.photo":"Фото пользователя (необязательно)","users.create":"Добавить пользователя","users.creating":"Создание пользователя...","users.created":"Пользователь успешно добавлен.","users.list":"Пользователи системы","users.admin":"Администратор","users.member":"Пользователь","users.loadFailed":"Не удалось загрузить список пользователей.","users.listRefreshFailed":"Список не обновлён; перезагрузите страницу.","users.connectionFailed":"Не удалось подключиться к серверу. Попробуйте ещё раз.","users.duplicate":"Этот логин уже используется.","users.avatarType":"Фото должно быть в формате JPG, PNG или WebP.","users.avatarTooLarge":"Размер фото не должен превышать 5 МБ.","users.invalid":"Проверьте данные. Логин: 3–64 символа, пароль: не менее 10 символов.","users.forbidden":"Для добавления пользователей нужны права администратора.","users.noUsers":"Пользователей пока нет.",
+    "dashboard.subtitle":"Общая информация о здании и состоянии устройств","dashboard.demo":"Демонстрационные данные","dashboard.metrics":"Основные показатели","dashboard.floors":"Этажи здания","dashboard.floorNote":"Этажи в модели мониторинга","dashboard.rooms":"Всего помещений","dashboard.roomNote":"Рассчитано по 3D-модели","dashboard.cameras":"Камеры в списке","dashboard.cameraNote":"Точки камер · статус подключения неизвестен","dashboard.activePorts":"Работающие порты помещений","dashboard.activePortsNote":"Телеметрия коммутаторов не подключена","dashboard.problemPorts":"Проблемные порты коммутаторов","dashboard.problemPortsNote":"Ожидаются данные о портах от сервера","dashboard.offlineCameras":"Не работающие камеры","dashboard.offlineCamerasNote":"Ожидаются данные о камерах от сервера","dashboard.floorRooms":"Помещения на 3-м этаже","dashboard.floorRoomsSub":"Количество помещений в 3D-модели","dashboard.cameraStatus":"Состояние камер","dashboard.cameraStatusSub":"Камеры в списке · состояние подключения не определено","dashboard.notice":"Чтобы отображать реальные состояния портов, коммутаторов и камер, необходимо подключить телеметрию устройств к серверу. Текущие числа основаны только на 3D-модели и демонстрационном списке.",
+    "switch.title":"Серверная · Коммутаторы","switch.subtitle":"3D-вид серверных шкафов и сетевого оборудования","switch.summary":"3 серверных шкафа&nbsp; · &nbsp;15 коммутаторов&nbsp; · &nbsp;Индикаторы портов активны","switch.racks":"Серверные шкафы и коммутаторы","switch.rack":"Серверный шкаф","switch.unit":"-й серверный шкаф","switch.position":"-й коммутатор","switch.demo":"демо-режим","switch.port":"Порт","switch.warning":"Предупреждение","switch.active":"Активен","switch.note":"Состояния портов показаны в качестве примера; реальная телеметрия коммутаторов не подключена.",
+    "phones.title":"Телефоны · Помещения","phones.subtitle":"Неоновая 3D-визуализация телефонов, размещённых в помещениях","phones.summary":"42 помещения&nbsp; · &nbsp;1 демонстрационный телефон в каждом&nbsp; · &nbsp;Нажмите на устройство, чтобы увидеть данные","phones.demoDevice":"Телефон · Демонстрационное устройство","phones.room":"помещение",
+    "floors.all":"Все","floors.first":"1-й этаж","floors.second":"2-й этаж","floors.third":"3-й этаж","floor.detail":"Помещения в 3D-модели","floor.rooms":"помещений",
+    "camera.connectionUnknown":"Статус подключения не получен от сервера","camera.unknown":"Неизвестно","camera.entrance":"Вход (ротонда, 1-й этаж)","camera.mainCorridor":"Главный коридор (1-й этаж)","camera.wingCorridor":"Коридор крыла (2-й этаж)","camera.office":"Офис (2-й этаж)","camera.hall":"Зал (3-й этаж)","camera.backyard":"Задний двор","camera.listTitle":"Список камер","camera.viewTitle":"Просмотр камер","camera.layoutHint":"Выберите количество окон в раскладке","camera.layout":"Раскладка камер","camera.live":"Прямой эфир","camera.offline":"Нет сигнала","camera.tileEmpty":"Пустое окно","camera.waiting":"Ожидание сигнала камеры","camera.statusCount":"Подключено: {online} / {total}","camera.statusUnavailable":"Нет связи с сервером для получения статуса камер.","camera.open":"Открыть камеру",
+    "module.unavailable":"Этот раздел пока не подключён к данным сервера.","feed.people":"Люди","feed.personDetected":"Личность определена: Aziz","feed.normal":"Обычное наблюдение","feed.faceId":"ID: Aziz (97%)"
+  }
+};
+const storage={
+  get(key,fallback){try{return localStorage.getItem(key)||fallback}catch(error){console.warn('Настройки браузера недоступны:',error);return fallback}},
+  set(key,value){try{localStorage.setItem(key,value)}catch(error){console.warn('Не удалось сохранить настройку:',error)}}
+};
+let language=storage.get('neonLanguage','uz');
+if(!Object.hasOwn(text,language))language='uz';
+let activeTheme=storage.get('neonTheme','dark');
+if(activeTheme!=='light')activeTheme='dark';
+let currentUser=null;
+document.documentElement.dataset.theme=activeTheme;
+const t=key=>text[language][key]||text.uz[key]||key;
+function applyStaticTranslations(){
+  document.querySelectorAll('[data-i18n]').forEach(node=>{node.innerHTML=t(node.dataset.i18n)});
+  document.querySelectorAll('[data-i18n-aria]').forEach(node=>node.setAttribute('aria-label',t(node.dataset.i18nAria)));
+  document.querySelectorAll('[data-i18n-title]').forEach(node=>node.title=t(node.dataset.i18nTitle));
+  document.querySelectorAll('.brand img,.login-brand img').forEach(image=>image.alt=language==='ru'?'Логотип Департамента охраны':'Qöriqlash departamenti logotipi');
+  document.getElementById('usersNav').hidden=!currentUser?.is_admin;
+  document.documentElement.lang=language;
+  document.getElementById('languageSelect').value=language;
+  document.querySelectorAll('#themeToggle').forEach(themeButton=>{
+    themeButton.textContent=t(activeTheme==='light'?'theme.dark':'theme.light');
+    themeButton.setAttribute('aria-label',`${t('settings.theme')} ${themeButton.textContent}`);
+    themeButton.setAttribute('aria-pressed',String(activeTheme==='light'));
+  });
+  document.getElementById('togglePassword').setAttribute('aria-label',t(document.getElementById('togglePassword').getAttribute('aria-pressed')==='true'?'auth.hidePassword':'auth.showPassword'));
+  document.getElementById('togglePassword').title=document.getElementById('togglePassword').getAttribute('aria-label');
+}
+function setTheme(theme){
+  activeTheme=theme==='light'?'light':'dark';
+  document.documentElement.dataset.theme=activeTheme;
+  storage.set('neonTheme',activeTheme);
+  if(typeof scene!=='undefined'){
+    const bg=activeTheme==='light'?0xe8eef5:0x05060f;
+    scene.background.setHex(bg);
+    scene.fog.color.setHex(bg);
+    const materials=Array.isArray(grid.material)?grid.material:[grid.material];
+    materials.forEach((material,index)=>material.color.setHex(activeTheme==='light'?(index===0?0xbd248f:0xb5c7d8):(index===0?0xff2bd6:0x1a2a55)));
+    keyLight.color.setHex(activeTheme==='light'?0xffffff:0xc9e8ff);
+    keyLight.intensity=activeTheme==='light'?1.5:1.25;
+    rimLight.intensity=activeTheme==='light'?8:16;
+    const hemisphere=scene.children.find(child=>child.isHemisphereLight);
+    if(hemisphere){
+      hemisphere.color.setHex(activeTheme==='light'?0xffffff:0x9ccfff);
+      hemisphere.groundColor.setHex(activeTheme==='light'?0x8798a8:0x10111b);
+    }
+    rackDark.color.setHex(activeTheme==='light'?0x526779:0x080e18);
+    rackMetal.color.setHex(activeTheme==='light'?0xb8c7d4:0x26374a);
+    switchMetal.color.setHex(activeTheme==='light'?0x65798b:0x182535);
+    phoneBodyMat.color.setHex(activeTheme==='light'?0x526779:0x101a2b);
+    floorSurfaces.forEach(mesh=>{
+      if(mesh.material.opacity>.9)mesh.material.color.setHex(activeTheme==='light'?0xb8c8d8:0x172437);
+    });
+  }
+  applyStaticTranslations();
+}
+function translateCameraName(camera){
+  const keys=['camera.entrance','camera.mainCorridor','camera.wingCorridor','camera.office','camera.hall','camera.backyard'];
+  return t(keys[Number(camera.id.split('-')[1])-1]);
+}
+function applyLanguage(){
+  applyStaticTranslations();
+  renderUserProfile();
+  if(loginMessageKey)document.getElementById('loginMessage').textContent=t(loginMessageKey);
+  renderDashboardLists();
+  renderSwitchGroups();
+  if(selectedSwitchId)showSwitchDetails(selectedSwitchId);
+  if(currentPage!=='Bosh sahifa'&&currentPage!=='Neon'&&currentPage!=="3D ko'rinish"&&currentPage!=='Switch'&&currentPage!=='Telefonlar'){
+    const pageKeys={"Bo'limlar":"nav.sections","Kameralar":"nav.cameras","Tarmoqlar":"nav.networks","Eshiklar":"nav.doors"};
+    document.getElementById('moduleTitle').textContent=t(pageKeys[currentPage]||'nav.home');
+  }
+  if(sel>=0)document.getElementById('pt').textContent=CAMS[sel].id+' · '+translateCameraName(CAMS[sel]);
+  if(document.getElementById('phoneInfo').style.display==='block'){
+    const device=phoneMeshes.find(item=>`${item.userData.floor}-${item.userData.room}`===document.getElementById('phoneRoom').dataset.location);
+    if(device)document.getElementById('phoneRoom').textContent=phoneLabel(device);
+  }
+  if(sel>=0)drawFeed();
+  if(currentPage==='Foydalanuvchilar'&&currentUser?.is_admin)loadUsers();
+  if(currentPage==='Kameralar'){
+    renderCameraBrowser();
+    renderCameraGrid();
+    refreshCameraStatuses();
+  }
+}
+function phoneLabel(device){
+  return language==='ru'
+    ?`${device.userData.floor}-й этаж · ${device.userData.room}-е помещение`
+    :`${device.userData.floor}-qavat · ${device.userData.room}-xona`;
+}
+const app=document.getElementById('app');
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x05060f);scene.fog=new THREE.FogExp2(0x05060f,0.02);
+const cam=new THREE.PerspectiveCamera(50,1,0.1,1000);
+const ren=new THREE.WebGLRenderer({antialias:true});ren.setPixelRatio(Math.min(devicePixelRatio,2));ren.outputEncoding=THREE.sRGBEncoding;ren.toneMapping=THREE.ACESFilmicToneMapping;ren.toneMappingExposure=1;ren.shadowMap.enabled=true;ren.shadowMap.type=THREE.PCFSoftShadowMap;app.appendChild(ren.domElement);
+const hemisphereLight=new THREE.HemisphereLight(0x9ccfff,0x10111b,.8);scene.add(hemisphereLight);
+const keyLight=new THREE.DirectionalLight(0xc9e8ff,1.25);keyLight.position.set(-12,18,14);keyLight.castShadow=true;keyLight.shadow.mapSize.set(2048,2048);keyLight.shadow.camera.left=-35;keyLight.shadow.camera.right=35;keyLight.shadow.camera.top=35;keyLight.shadow.camera.bottom=-35;keyLight.shadow.camera.far=90;keyLight.shadow.bias=-.0005;keyLight.shadow.radius=4;scene.add(keyLight);
+const rimLight=new THREE.PointLight(0x00d9ff,16,35);rimLight.position.set(8,9,-8);scene.add(rimLight);
+function resize(){const w=app.clientWidth,h=app.clientHeight;ren.setSize(w,h);cam.aspect=w/h;cam.updateProjectionMatrix()}
+addEventListener('resize',resize);resize();
+
+// zamin (grid)
+const grid=new THREE.GridHelper(40,40,0xff2bd6,0x1a2a55);scene.add(grid);
+const rackScene=new THREE.Group();rackScene.visible=false;scene.add(rackScene);
+const portLeds=[];
+const phoneScene=new THREE.Group();phoneScene.visible=false;scene.add(phoneScene);
+const phoneMeshes=[];
+let currentPage='Bosh sahifa';
+let cameraLayoutSize=4;
+let cameraTileIds=[];
+let selectedCameraId=null;
+let cameraStatuses={};
+let cameraStatusTimer=null;
+const rackMetal=new THREE.MeshStandardMaterial({color:0x26374a,metalness:.78,roughness:.3});
+const rackDark=new THREE.MeshStandardMaterial({color:0x080e18,metalness:.55,roughness:.42});
+const switchMetal=new THREE.MeshStandardMaterial({color:0x182535,metalness:.72,roughness:.28});
+const cyanGlow=new THREE.MeshBasicMaterial({color:0x00f0ff});
+const greenGlow=new THREE.MeshBasicMaterial({color:0x36ff98});
+function addRackBox(w,h,d,x,y,z,material,parent=rackScene){
+  const mesh=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),material);
+  mesh.position.set(x,y,z);mesh.castShadow=true;mesh.receiveShadow=true;parent.add(mesh);
+  return mesh;
+} 
+[-7,0,7].forEach((rackX,rackIndex)=>{
+  const rack=new THREE.Group();rack.position.x=rackX;rackScene.add(rack);
+  addRackBox(.2,7.9,2.35,-2.05,4.1,0,rackDark,rack);
+  addRackBox(.2,7.9,2.35,2.05,4.1,0,rackDark,rack);
+  addRackBox(4.1,.18,2.35,0,8.12,0,rackDark,rack);
+  addRackBox(4.1,.18,2.35,0,.08,0,rackDark,rack);
+  addRackBox(4.15,7.7,.1,0,4.1,-1.23,rackMetal,rack);
+  [-2.18,2.18].forEach(x=>addRackBox(.16,8.3,.18,x,4.15,1.28,rackMetal,rack));
+  [-2.1,2.1].forEach(x=>[-1.05,1.28].forEach(z=>addRackBox(.13,8.25,.13,x,4.15,z,rackMetal,rack)));
+  addRackBox(4.25,.14,.18,0,8.22,1.28,rackMetal,rack);
+  addRackBox(4.25,.14,.18,0,.08,1.28,rackMetal,rack);
+  addRackBox(3.9,.05,.05,0,7.8,1.4,cyanGlow,rack);
+  for(let switchIndex=0;switchIndex<5;switchIndex++){
+    const y=1.05+switchIndex*1.4;
+    addRackBox(3.65,.78,.72,0,y,.72,switchMetal,rack);
+    addRackBox(3.35,.04,.035,0,y+.34,1.1,cyanGlow,rack);
+    addRackBox(.12,.12,.04,-1.58,y,1.12,greenGlow,rack);
+    for(let portIndex=0;portIndex<12;portIndex++){
+      const x=-1.42+portIndex*.25;
+      addRackBox(.16,.2,.05,x,y-.02,1.105,rackDark,rack);
+      const led=new THREE.Mesh(new THREE.SphereGeometry(.045,8,8),portIndex%4===0?greenGlow:cyanGlow);
+      led.position.set(x,y-.22,1.13);rack.add(led);
+      portLeds.push({mesh:led,phase:(rackIndex*13+switchIndex*7+portIndex)*.73});
+    }
+    addRackBox(.28,.11,.05,-1.48,y+.19,1.12,rackMetal,rack);
+  }
+});
+const switchDevices=Array.from({length:15},(_,index)=>({
+  id:`SW-${String(index+1).padStart(2,'0')}`,
+  rack:Math.floor(index/5)+1,
+  position:index%5+1,
+  portCount:12
+}));
+const switchGroups=document.getElementById('switchGroups');
+const switchDetails=document.getElementById('switchDetails');
+let selectedSwitchId=switchDevices[0].id;
+function renderSwitchGroups(){
+switchGroups.innerHTML=[1,2,3].map(rack=>`
+  <section class="switch-rack-menu" aria-label="${t('switch.rack')} ${rack}">
+    <h2>${t('switch.rack')} ${rack}</h2>
+    <div class="switch-buttons">${switchDevices.filter(device=>device.rack===rack).map(device=>`
+      <button type="button" data-switch-id="${device.id}" class="${device.id===selectedSwitchId?'selected':''}">${device.id}</button>
+    `).join('')}</div>
+  </section>
+`).join('');
+}
+renderSwitchGroups();
+function showSwitchDetails(deviceId){
+  const device=switchDevices.find(item=>item.id===deviceId);
+  if(!device)return;
+  selectedSwitchId=deviceId;
+  switchGroups.querySelectorAll('[data-switch-id]').forEach(button=>{
+    const selected=button.dataset.switchId===deviceId;
+    button.classList.toggle('selected',selected);
+    if(selected)button.setAttribute('aria-pressed','true');
+    else button.setAttribute('aria-pressed','false');
+  });
+  const ports=Array.from({length:device.portCount},(_,index)=>{
+    const hasDemoWarning=(device.position*3+index)%11===0;
+    return `<span class="switch-port${hasDemoWarning?' demo-warning':''}">${t('switch.port')} ${String(index+1).padStart(2,'0')} · ${hasDemoWarning?t('switch.warning'):t('switch.active')}</span>`;
+  }).join('');
+  switchDetails.innerHTML=`
+    <h2>${device.id} · ${language==='ru'?'коммутатор ':''}${device.position}</h2>
+    <p>${language==='ru'?`${device.rack}-й серверный шкаф · ${device.portCount} портов · ${t('switch.demo')}`:`${device.rack}-server shkafi · ${device.portCount} port · ${t('switch.demo')}`}</p>
+    <div class="switch-port-list">${ports}</div>
+    <div class="switch-note">${t('switch.note')}</div>
+  `;
+}
+switchGroups.addEventListener('click',event=>{
+  const button=event.target.closest('[data-switch-id]');
+  if(button)showSwitchDetails(button.dataset.switchId);
+});
+showSwitchDetails(selectedSwitchId);
+const phoneBodyMat=new THREE.MeshStandardMaterial({color:0x101a2b,metalness:.65,roughness:.28,emissive:0x00101b});
+const phoneScreenMat=new THREE.MeshStandardMaterial({color:0x062b46,metalness:.3,roughness:.2,emissive:0x00415c,emissiveIntensity:1.6});
+const phoneEdgeMat=new THREE.LineBasicMaterial({color:0x00eaff,transparent:true,opacity:.95});
+
+// bino: 3 qavat
+const neon=(c)=>new THREE.LineBasicMaterial({color:c,transparent:true,opacity:.95});
+const glowMat=(c)=>new THREE.LineBasicMaterial({color:c,transparent:true,opacity:.25,blending:THREE.AdditiveBlending});
+let focus=-1,ty=2.5,cy=2.5;
+const FG=[0,1,2].map(()=>{const g=new THREE.Group();scene.add(g);return g});
+const IN=[0,1,2].map(()=>{const g=new THREE.Group();g.visible=false;scene.add(g);return g});
+const floorSurfaces=[],floorOutlines=[],floorGlows=[],facadeGlasses=[];
+const environmentScene=new THREE.Group();
+scene.add(environmentScene);
+const OUT=new THREE.Shape();
+OUT.moveTo(-10,-3.3);
+[[-3.6,-3.3],[-3.6,-9.4],[4.2,-9.4],[4.2,-3.3],[10,-3.3],[10,3.3],[3.3,3.3]].forEach(p=>OUT.lineTo(p[0],p[1]));
+OUT.absarc(.9,3.3,2.4,0,Math.PI,false);OUT.lineTo(-10,3.3);OUT.closePath();
+function floor(y,c,k){
+  const g=new THREE.ExtrudeGeometry(OUT,{depth:2,bevelEnabled:false,curveSegments:24});g.rotateX(Math.PI/2);
+  const m=new THREE.Mesh(g,new THREE.MeshStandardMaterial({color:0x172437,roughness:.78,metalness:.12}));
+  m.castShadow=true;m.receiveShadow=true;
+  m.position.y=y+1;FG[k].add(m);floorSurfaces.push(m);
+  const e=new THREE.LineSegments(new THREE.EdgesGeometry(g,20),neon(c));e.position.y=y+1;FG[k].add(e);
+  floorOutlines.push(e);
+  const e2=e.clone();e2.material=glowMat(c);e2.scale.set(1.01,1.04,1.01);FG[k].add(e2);floorGlows.push(e2);
+}
+floor(1,0x00f0ff,0);floor(3.05,0x00c8ff,1);floor(5.1,0xff2bd6,2);
+// xonalar (chizma bo'yicha taxminiy)
+const R=[[-8.35,1.9,3.3,2.6],[-5.05,1.9,3.3,2.6],[-2.45,1.9,1.9,2.6],[.9,1.9,4.8,2.6],[4.975,1.9,3.35,2.6],[8.325,1.9,3.35,2.6],
+ [-8.35,-1.9,3.3,2.6],[-5.15,-1.9,3.1,2.6],[5.65,-1.9,2.9,2.6],[8.55,-1.9,2.9,2.6],
+ [-1.95,-7.825,3.1,2.95],[-1.95,-4.875,3.1,2.95],[2.55,-7.825,3.1,2.95],[2.55,-4.875,3.1,2.95]];
+R.forEach(([x,z],roomIndex)=>{
+  [1,3.05,5.1].forEach((floorY,floorIndex)=>{
+    const device=new THREE.Group();
+    device.position.set(x,floorY-.68,z);
+    const body=new THREE.Mesh(new THREE.BoxGeometry(.34,.62,.1),phoneBodyMat);
+    body.castShadow=true;device.add(body);
+    const screen=new THREE.Mesh(new THREE.BoxGeometry(.26,.46,.012),phoneScreenMat);
+    screen.position.set(0,.015,.057);device.add(screen);
+    const edge=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(.36,.64,.11)),phoneEdgeMat);
+    edge.position.z=.006;device.add(edge);
+    const speaker=new THREE.Mesh(new THREE.BoxGeometry(.075,.012,.008),cyanGlow);
+    speaker.position.set(0,.265,.064);device.add(speaker);
+    const home=new THREE.Mesh(new THREE.CircleGeometry(.025,12),cyanGlow);
+    home.position.set(0,-.255,.064);device.add(home);
+    device.userData={floor:floorIndex+1,room:roomIndex+1};
+    phoneScene.add(device);phoneMeshes.push(device);
+  });
+});
+[0,1,2].forEach(k=>{const y=[1,3.05,5.1][k],c=[0x00f0ff,0x00c8ff,0xff2bd6][k];
+  R.forEach(([x,z,w,d])=>{
+    const e=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(w,1.6,d)),neon(c));e.position.set(x,y-.2,z);IN[k].add(e);
+    const f=new THREE.Mesh(new THREE.PlaneGeometry(w,d),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:.1,side:2}));f.rotation.x=-Math.PI/2;f.position.set(x,y-.99,z);IN[k].add(f)});
+  const pts=[];for(let a=0;a<=Math.PI+.01;a+=Math.PI/24)pts.push(new THREE.Vector3(.9+1.6*Math.cos(a),y-.2,3.3+1.6*Math.sin(a)));
+  IN[k].add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts),neon(c)));
+});
+// old fasaddagi oynalar
+for(const i of[-9,-7.5,-6,-4.5,-3,4.8,6.3,7.8,9.1]){for(const [k,y] of [[0,1],[1,3.05],[2,5.1]]){
+  const glass=new THREE.Mesh(new THREE.PlaneGeometry(1.08,.72),new THREE.MeshStandardMaterial({color:0x153b62,emissive:0x071b31,metalness:.65,roughness:.2}));
+  glass.position.set(i,y,3.345);FG[k].add(glass);facadeGlasses.push(glass);
+  const frame=new THREE.LineSegments(new THREE.EdgesGeometry(new THREE.BoxGeometry(1.2,.84,.06)),neon(0x3a7bff));frame.position.set(i,y,3.37);FG[k].add(frame);
+  const mullion=new THREE.Mesh(new THREE.BoxGeometry(.035,.72,.07),new THREE.MeshStandardMaterial({color:0x60788f,metalness:.55,roughness:.3}));mullion.position.set(i,y,3.38);FG[k].add(mullion);
+}}
+
+// kameralar
+const CAMS=[
+ {id:"CAM-1",name:"Kirish (rotunda, 1-qavat)",p:[.9,1.5,5.0]},
+ {id:"CAM-2",name:"Asosiy yo'lak (1-qavat)",p:[-6,1.8,0]},
+ {id:"CAM-3",name:"Qanot yo'lagi (2-qavat)",p:[.3,3.6,-6.5]},
+ {id:"CAM-4",name:"Ofis (2-qavat)",p:[7,3.6,1.9]},
+ {id:"CAM-5",name:"Zal (3-qavat)",p:[.9,5.6,2.0]},
+ {id:"CAM-6",name:"Orqa hovli",p:[.3,.4,-11]}
+];
+function setBuildingStyle(style){
+  const neonStyle=style==='neon';
+  environmentScene.visible=!neonStyle;
+  skyDome.visible=!neonStyle;
+  grid.visible=neonStyle;
+  scene.background.set(neonStyle?0x05060f:0x91c5e8);
+  scene.fog.color.set(neonStyle?0x05060f:0xb8d8e9);
+  scene.fog.density=neonStyle?.02:.0018;
+  hemisphereLight.color.set(neonStyle?0x9ccfff:0xb8def5);
+  hemisphereLight.groundColor.set(neonStyle?0x10111b:0x615d4c);
+  hemisphereLight.intensity=neonStyle?.8:.68;
+  keyLight.color.set(neonStyle?0xc9e8ff:0xfff0d7);
+  keyLight.intensity=neonStyle?1.25:1.55;
+  rimLight.intensity=neonStyle?16:0;
+  ren.toneMappingExposure=1;
+  FG.forEach(group=>group.visible=neonStyle);
+  IN.forEach(group=>group.visible=neonStyle&&(focus<0||IN.indexOf(group)===focus));
+  markers.forEach(marker=>{
+    const visible=neonStyle&&(focus<0||CAMS[marker.userData.i].f===focus);
+    marker.visible=visible;
+    marker.userData.ring.visible=visible;
+  });
+  heats.forEach((heat,index)=>{heat.visible=neonStyle&&(focus<0||CAMS[index].f===focus)});
+  floorSurfaces.forEach(mesh=>{
+    mesh.material.transparent=neonStyle;
+    mesh.material.opacity=neonStyle ? .2 : 1;
+    mesh.material.depthWrite=!neonStyle;
+    mesh.material.color.set(neonStyle?0x062044:(activeTheme==='light'?0xb8c8d8:0x172437));
+    mesh.material.emissive.set(neonStyle?0x00172a:0x000000);
+    mesh.material.needsUpdate=true;
+  });
+  floorOutlines.forEach(line=>{line.material.opacity=neonStyle?.95:.2});
+  floorGlows.forEach(line=>{line.material.opacity=neonStyle?.25:.035});
+  facadeGlasses.forEach(mesh=>{
+    mesh.material.color.set(neonStyle?0x09294b:(activeTheme==='light'?0x8aa9c3:0x153b62));
+    mesh.material.emissive.set(neonStyle?0x001a33:0x071b31);
+    mesh.material.needsUpdate=true;
+  });
+}
+
+const cityMaterials={
+  ground:new THREE.MeshStandardMaterial({color:0x73746d,roughness:1}),
+  lawn:new THREE.MeshStandardMaterial({color:0x54743e,roughness:.96}),
+  path:new THREE.MeshStandardMaterial({color:0xc9c6bc,roughness:.95}),
+  road:new THREE.MeshStandardMaterial({color:0x35383a,roughness:.92}),
+  concrete:new THREE.MeshStandardMaterial({color:0xe8dda9,roughness:.88}),
+  brick:new THREE.MeshStandardMaterial({color:0x9b6248,roughness:.9}),
+  brickLight:new THREE.MeshStandardMaterial({color:0xb77b5c,roughness:.9}),
+  trim:new THREE.MeshStandardMaterial({color:0xf8f0d2,roughness:.8}),
+  darkWindow:new THREE.MeshStandardMaterial({color:0x344c5c,metalness:.22,roughness:.2}),
+  litWindow:new THREE.MeshStandardMaterial({color:0x9b9b81,emissive:0x494631,emissiveIntensity:.25,roughness:.5}),
+  trunk:new THREE.MeshStandardMaterial({color:0x5b4632,roughness:1}),
+  leaves:new THREE.MeshStandardMaterial({color:0x42633d,roughness:.94}),
+  leavesLight:new THREE.MeshStandardMaterial({color:0x607a48,roughness:.94}),
+  hedge:new THREE.MeshStandardMaterial({color:0x3e5b34,roughness:1}),
+  metal:new THREE.MeshStandardMaterial({color:0x343b3c,metalness:.55,roughness:.55}),
+  water:new THREE.MeshStandardMaterial({color:0x6da6a5,metalness:.25,roughness:.25}),
+  roof:new THREE.MeshStandardMaterial({color:0x34445b,roughness:.76}),
+  carGlass:new THREE.MeshStandardMaterial({color:0x253e50,metalness:.32,roughness:.18}),
+  tire:new THREE.MeshStandardMaterial({color:0x202326,roughness:.92}),
+  rubberTrim:new THREE.MeshStandardMaterial({color:0x34383a,roughness:.8}),
+  headlight:new THREE.MeshStandardMaterial({color:0xfff0bc,emissive:0xffd66b,emissiveIntensity:.3,roughness:.28}),
+  gold:new THREE.MeshStandardMaterial({color:0xe9ca4a,metalness:.25,roughness:.38})
+};
+function createSkyDome(){
+  const canvas=document.createElement('canvas');
+  canvas.width=2048;canvas.height=1024;
+  const context=canvas.getContext('2d');
+  if(!context)throw new Error('Sky texture canvas is unavailable');
+  const skyGradient=context.createLinearGradient(0,0,0,canvas.height);
+  skyGradient.addColorStop(0,'#397fb8');
+  skyGradient.addColorStop(.38,'#76b5df');
+  skyGradient.addColorStop(.68,'#b7d9e9');
+  skyGradient.addColorStop(1,'#e2eceb');
+  context.fillStyle=skyGradient;
+  context.fillRect(0,0,canvas.width,canvas.height);
+  const sunGlow=context.createRadialGradient(1560,120,8,1560,120,390);
+  sunGlow.addColorStop(0,'rgba(255,255,238,.64)');
+  sunGlow.addColorStop(.18,'rgba(255,255,245,.25)');
+  sunGlow.addColorStop(1,'rgba(255,255,255,0)');
+  context.fillStyle=sunGlow;
+  context.fillRect(1120,0,880,520);
+
+  let seed=72631;
+  const random=()=>{seed=(seed*1664525+1013904223)>>>0;return seed/4294967296};
+  for(let cloudIndex=0;cloudIndex<52;cloudIndex++){
+    const centerX=random()*canvas.width;
+    const centerY=395+random()*175;
+    const cloudWidth=90+random()*145;
+    const cloudHeight=42+random()*48;
+    context.save();
+    context.translate(centerX,centerY);
+    context.scale(1,cloudHeight/cloudWidth);
+    context.filter='blur(6px)';
+    context.fillStyle='rgba(78,111,132,.18)';
+    context.beginPath();
+    context.ellipse(0,cloudWidth*.17,cloudWidth*.52,cloudWidth*.15,0,0,Math.PI*2);
+    context.fill();
+    context.filter='none';
+    const puffs=6+Math.floor(random()*9);
+    for(let puff=0;puff<puffs;puff++){
+      const x=(random()-.5)*cloudWidth;
+      const y=(random()-.5)*cloudWidth*.24;
+      const radius=cloudWidth*(.12+random()*.13);
+      const puffGradient=context.createRadialGradient(x-radius*.2,y-radius*.25,radius*.08,x,y,radius);
+      puffGradient.addColorStop(0,'rgba(255,255,255,.92)');
+      puffGradient.addColorStop(.58,'rgba(250,253,255,.72)');
+      puffGradient.addColorStop(1,'rgba(245,250,253,0)');
+      context.fillStyle=puffGradient;
+      context.beginPath();
+      context.arc(x,y,radius,0,Math.PI*2);
+      context.fill();
+    }
+    context.restore();
+  }
+  const texture=new THREE.CanvasTexture(canvas);
+  texture.encoding=THREE.sRGBEncoding;
+  texture.anisotropy=Math.min(4,ren.capabilities.getMaxAnisotropy());
+  const dome=new THREE.Mesh(
+    new THREE.SphereGeometry(115,40,28),
+    new THREE.MeshBasicMaterial({map:texture,side:THREE.BackSide,depthWrite:false,fog:false})
+  );
+  dome.frustumCulled=false;
+  dome.renderOrder=-100;
+  dome.visible=false;
+  scene.add(dome);
+  return dome;
+}
+const skyDome=createSkyDome();
+const environmentGeometries={
+  unitBox:new THREE.BoxGeometry(1,1,1),
+  treeTrunk:new THREE.CylinderGeometry(.13,.22,1,12),
+  foliage:new THREE.SphereGeometry(1,14,10),
+  shrub:new THREE.IcosahedronGeometry(1,0),
+  fencePost:new THREE.BoxGeometry(.14,1.05,.14),
+  rail:new THREE.BoxGeometry(1,.07,.07)
+};
+function addEnvironmentBox(parent,geometry,material,x,y,z,sx,sy,sz){
+  const mesh=new THREE.Mesh(geometry,material);
+  mesh.position.set(x,y,z);
+  mesh.scale.set(sx,sy,sz);
+  mesh.castShadow=true;
+  mesh.receiveShadow=true;
+  parent.add(mesh);
+  return mesh;
+}
+function addApartmentBuilding({x,z,width,depth,height,floors,brickFacade=false,balconies=false}){
+  const building=new THREE.Group();
+  building.position.set(x,0,z);
+  environmentScene.add(building);
+  const facade=brickFacade?cityMaterials.brick:cityMaterials.concrete;
+  addEnvironmentBox(building,environmentGeometries.unitBox,facade,0,height/2,0,width,height,depth);
+  addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,0,height+.16,0,width+.65,.32,depth+.45);
+  addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,0,.32,depth/2+.04,width+.25,.38,.16);
+  const floorsCount=floors;
+  const floorHeight=height/floorsCount;
+  const windowColumns=Math.max(5,Math.floor(width/1.65));
+  const windowWidth=Math.min(.76,(width-.7)/windowColumns*.52);
+  for(let floorIndex=0;floorIndex<floorsCount;floorIndex++){
+    const y=.8+floorIndex*floorHeight;
+    addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,0,y-.48,depth/2+.08,width+.15,.09,.16);
+    for(let column=0;column<windowColumns;column++){
+      const wx=-width/2+.65+(column+.5)*(width-1.3)/windowColumns;
+      const windowHeight=Math.min(1.05,floorHeight*.55);
+      const paneMaterial=(floorIndex+column)%6===0?cityMaterials.litWindow:cityMaterials.darkWindow;
+      addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,wx,y,depth/2+.11,windowWidth+.13,windowHeight+.14,.12);
+      addEnvironmentBox(building,environmentGeometries.unitBox,paneMaterial,wx,y,depth/2+.19,windowWidth,windowHeight,.035);
+      if(brickFacade){
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.brickLight,wx-windowWidth*.62,y,depth/2+.105,.07,windowHeight+.2,.08);
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.brickLight,wx+windowWidth*.62,y,depth/2+.105,.07,windowHeight+.2,.08);
+      }
+      if(balconies&&floorIndex>0&&column%2===0){
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,wx,y-windowHeight*.64,depth/2+.38,windowWidth+.25,.09,.48);
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.metal,wx,y-windowHeight*.38,depth/2+.58,windowWidth+.2,.06,.05);
+      }
+    }
+    if(brickFacade){
+      for(const side of [-1,1]){
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,side*(width/2-.16),y,depth/2+.12,.2,floorHeight*.82,.18);
+      }
+    }
+  }
+  for(const side of [-1,1]){
+    addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,side*(width/2+.12),height/2,0,.28,height+.2,depth+.12);
+  }
+  return building;
+}
+function addCityTree(x,z,scale=1,lightLeaves=false){
+  const tree=new THREE.Group();
+  tree.position.set(x,0,z);
+  tree.scale.setScalar(scale);
+  environmentScene.add(tree);
+  addEnvironmentBox(tree,environmentGeometries.treeTrunk,cityMaterials.trunk,0,.95,0,1,1.9,1);
+  const foliageMaterial=lightLeaves?cityMaterials.leavesLight:cityMaterials.leaves;
+  const branches=[
+    [[0,1.15,0],[-.55,2.05,.12]],
+    [[0,1.35,0],[.5,2.15,-.08]],
+    [[0,1.45,0],[.05,2.55,.16]]
+  ];
+  branches.forEach(([start,end])=>{
+    const from=new THREE.Vector3(...start);
+    const to=new THREE.Vector3(...end);
+    const direction=to.clone().sub(from);
+    const branch=new THREE.Mesh(new THREE.CylinderGeometry(.035,.075,direction.length(),7),cityMaterials.trunk);
+    branch.position.copy(from).add(to).multiplyScalar(.5);
+    branch.quaternion.setFromUnitVectors(new THREE.Vector3(0,1,0),direction.normalize());
+    branch.castShadow=true;
+    tree.add(branch);
+  });
+  const crownPositions=[
+    [0,2.55,0,.68],[-.42,2.2,.08,.56],[.43,2.18,-.08,.58],
+    [-.18,2.76,.3,.49],[.26,2.72,-.3,.5],[-.68,2.43,-.2,.4],
+    [.68,2.42,.22,.42],[-.28,1.98,-.25,.4],[.22,2.02,.28,.42],
+    [0,3.04,0,.36]
+  ];
+  crownPositions.forEach(([lx,ly,lz,size],index)=>{
+    const crown=new THREE.Mesh(environmentGeometries.foliage,index%4===0?cityMaterials.leaves:foliageMaterial);
+    crown.position.set(lx,ly,lz);
+    crown.scale.set(size,size*(.82+(index%3)*.1),size*.88);
+    crown.castShadow=true;
+    crown.receiveShadow=true;
+    tree.add(crown);
+  });
+  return tree;
+}
+function addGardenBed(x,z,width,depth){
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.lawn,x,-.06,z,width,.12,depth);
+  const shrubCount=Math.max(3,Math.floor(width/1.25));
+  for(let index=0;index<shrubCount;index++){
+    const shrub=new THREE.Mesh(environmentGeometries.shrub,cityMaterials.hedge);
+    shrub.position.set(x-width/2+(index+.5)*width/shrubCount,.28,z);
+    shrub.scale.set(.48,.4,.42);
+    shrub.castShadow=true;
+    environmentScene.add(shrub);
+  }
+}
+function addCampusWing({x,z,width,depth,height,floors,gabledRoof=false}){
+  const building=new THREE.Group();
+  building.position.set(x,0,z);
+  environmentScene.add(building);
+  addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.concrete,0,height/2,0,width,height,depth);
+  addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.brick,0,.24,0,width+.2,.48,depth+.2);
+  addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,0,height+.1,0,width+.42,.2,depth+.35);
+  const front=depth/2+.11;
+  const floorHeight=(height-.6)/floors;
+  const columns=Math.max(4,Math.floor(width/1.55));
+  const windowWidth=Math.min(.8,(width-1)/columns*.52);
+  for(let floorIndex=0;floorIndex<floors;floorIndex++){
+    const y=.82+floorIndex*floorHeight;
+    for(let column=0;column<columns;column++){
+      const wx=-width/2+.5+(column+.5)*(width-1)/columns;
+      addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,wx,y,front,windowWidth+.16,1.12,.12);
+      addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.darkWindow,wx,y,front+.075,windowWidth,.96,.035);
+      addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.metal,wx,y,front+.1,.045,.96,.045);
+      addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,wx,y-.56,front+.14,windowWidth+.28,.08,.28);
+    }
+    addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,0,y-.68,front,width,.1,.18);
+  }
+  for(const side of [-1,1]){
+    const sideX=side*(width/2+.07);
+    for(let floorIndex=0;floorIndex<floors;floorIndex++){
+      const y=.82+floorIndex*floorHeight;
+      for(let column=0;column<Math.max(3,Math.floor(depth/2.2));column++){
+        const wz=-depth/2+.8+(column+.5)*(depth-1.6)/Math.max(3,Math.floor(depth/2.2));
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,sideX,y,wz,.12,1.04,.78);
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.darkWindow,sideX+side*.075,y,wz,.035,.88,.62);
+      }
+    }
+    addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,side*(width/2+.16),height/2,0,.24,height+.18,depth+.16);
+  }
+  if(!gabledRoof){
+    for(const [px,pz,sx,sz] of [
+      [0,-depth/2,width+.42,.18],[0,depth/2,width+.42,.18],
+      [-width/2,0,.18,depth+.42],[width/2,0,.18,depth+.42]
+    ]){
+      addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,px,height+.22,pz,sx,.36,sz);
+    }
+    for(const side of [-1,1]){
+      for(const zOffset of [-depth*.32,0,depth*.32]){
+        addEnvironmentBox(building,environmentGeometries.unitBox,cityMaterials.trim,side*(width/2-.16),height+.43,zOffset,.5,.08,.5);
+      }
+    }
+  }
+  if(gabledRoof){
+    const halfSpan=width/2+.35;
+    const rise=1.45;
+    const slope=Math.atan2(rise,halfSpan);
+    const panelLength=Math.hypot(halfSpan,rise);
+    for(const side of [-1,1]){
+      const roof=new THREE.Mesh(new THREE.BoxGeometry(panelLength,.2,depth+.65),cityMaterials.roof);
+      roof.position.set(x+side*halfSpan/2,height+rise/2,z);
+      roof.rotation.z=-side*slope;
+      roof.castShadow=true;roof.receiveShadow=true;environmentScene.add(roof);
+    }
+    const gableShape=new THREE.Shape();
+    gableShape.moveTo(-width/2,height);
+    gableShape.lineTo(0,height+rise);
+    gableShape.lineTo(width/2,height);
+    gableShape.closePath();
+    const gableMaterial=new THREE.MeshStandardMaterial({color:cityMaterials.concrete.color,roughness:.88,side:THREE.DoubleSide});
+    for(const side of [-1,1]){
+      const gable=new THREE.Mesh(new THREE.ShapeGeometry(gableShape),gableMaterial);
+      gable.position.set(x,0,z+side*(depth/2+.01));
+      gable.castShadow=true;gable.receiveShadow=true;environmentScene.add(gable);
+    }
+    addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.roof,x,height+rise,z,panelLength*.12,.3,depth+.75);
+  }
+  return building;
+}
+function addCampusCar(x,z,color){
+  const car=new THREE.Group();
+  car.position.set(x,0,z);
+  environmentScene.add(car);
+  const paint=new THREE.MeshStandardMaterial({color,metalness:.28,roughness:.32});
+  const bodyShape=new THREE.Shape();
+  bodyShape.moveTo(-1.72,.38);
+  bodyShape.quadraticCurveTo(-1.9,.4,-1.92,.62);
+  bodyShape.lineTo(-1.72,.82);
+  bodyShape.quadraticCurveTo(-1.62,.92,-1.35,.96);
+  bodyShape.lineTo(1.34,.9);
+  bodyShape.quadraticCurveTo(1.68,.86,1.82,.66);
+  bodyShape.lineTo(1.76,.4);
+  bodyShape.quadraticCurveTo(1.68,.3,1.5,.3);
+  bodyShape.lineTo(-1.48,.3);
+  bodyShape.quadraticCurveTo(-1.66,.3,-1.72,.38);
+  const bodyGeometry=new THREE.ExtrudeGeometry(bodyShape,{depth:1.28,bevelEnabled:true,bevelSegments:2,steps:1,bevelSize:.07,bevelThickness:.07,curveSegments:5});
+  bodyGeometry.translate(0,0,-.64);
+  const body=new THREE.Mesh(bodyGeometry,paint);
+  body.castShadow=true;body.receiveShadow=true;car.add(body);
+
+  const cabinShape=new THREE.Shape();
+  cabinShape.moveTo(-1.12,.91);
+  cabinShape.lineTo(-.64,1.58);
+  cabinShape.quadraticCurveTo(-.55,1.7,-.34,1.7);
+  cabinShape.lineTo(.68,1.65);
+  cabinShape.quadraticCurveTo(.83,1.62,.95,1.42);
+  cabinShape.lineTo(1.28,.92);
+  cabinShape.closePath();
+  const cabinGeometry=new THREE.ExtrudeGeometry(cabinShape,{depth:1.08,bevelEnabled:true,bevelSegments:2,bevelSize:.035,bevelThickness:.035,curveSegments:5});
+  cabinGeometry.translate(0,0,-.54);
+  const cabin=new THREE.Mesh(cabinGeometry,paint);
+  cabin.castShadow=true;car.add(cabin);
+  for(const [points,z] of [
+    [[[-1.08,1.02],[-.65,1.57],[-.55,1.56],[-.9,1.02]],-.52],
+    [[[.76,1.56],[1.22,1],[1.1,1],[.68,1.55]],-.52]
+  ]){
+    const glassShape=new THREE.Shape();
+    glassShape.moveTo(points[0][0],points[0][1]);
+    points.slice(1).forEach(([px,py])=>glassShape.lineTo(px,py));
+    glassShape.closePath();
+    const glassGeometry=new THREE.ExtrudeGeometry(glassShape,{depth:1.04,bevelEnabled:false});
+    glassGeometry.translate(0,0,z);
+    const windshield=new THREE.Mesh(glassGeometry,cityMaterials.carGlass);
+    windshield.castShadow=true;car.add(windshield);
+  }
+  for(const side of [-1,1]){
+    for(const [windowX,windowY,width,height] of [[-.43,1.36,.63,.47],[.42,1.35,.62,.44]]){
+      addEnvironmentBox(car,environmentGeometries.unitBox,cityMaterials.carGlass,windowX,windowY,side*.555,width,height,.025);
+      addEnvironmentBox(car,environmentGeometries.unitBox,cityMaterials.rubberTrim,windowX,windowY-height/2,side*.57,width,.035,.035);
+    }
+    addEnvironmentBox(car,environmentGeometries.unitBox,cityMaterials.carGlass,-1.15,1.26,side*.33,.045,.36,.38);
+    addEnvironmentBox(car,environmentGeometries.unitBox,cityMaterials.rubberTrim,0,.69,side*.655,1.15,.035,.035);
+    for(const axle of [-1.12,1.12]){
+      const wheel=new THREE.Mesh(new THREE.CylinderGeometry(.34,.34,.2,24),cityMaterials.tire);
+      wheel.rotation.z=Math.PI/2;wheel.position.set(axle,.36,side*.65);wheel.castShadow=true;car.add(wheel);
+      const hub=new THREE.Mesh(new THREE.CylinderGeometry(.17,.17,.205,16),cityMaterials.metal);
+      hub.rotation.z=Math.PI/2;hub.position.copy(wheel.position);hub.position.z+=side*.025;car.add(hub);
+      const hubCap=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,.21,12),cityMaterials.rubberTrim);
+      hubCap.rotation.z=Math.PI/2;hubCap.position.copy(wheel.position);hubCap.position.z+=side*.032;car.add(hubCap);
+    }
+    for(const axle of [-1.66,1.68]){
+      addEnvironmentBox(car,environmentGeometries.unitBox,axle<0?cityMaterials.headlight:cityMaterials.brickLight,axle,.65,side*.42,.09,.16,.22);
+    }
+    addEnvironmentBox(car,environmentGeometries.unitBox,cityMaterials.rubberTrim,-1.83,.38,side*.25,.16,.13,.22);
+    addEnvironmentBox(car,environmentGeometries.unitBox,cityMaterials.rubberTrim,1.74,.38,side*.25,.12,.13,.22);
+  }
+}
+function buildSurroundings(){
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.ground,0,-.32,-2,1200,.25,1200);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.lawn,0,-.13,6.5,34,.16,23);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.path,0,-.08,3.2,24,.12,15);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.path,0,-.07,7,2.8,.13,8);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.path,-11,-.045,6,2,.08,14);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.path,11,-.045,6,2,.08,14);
+
+  const rearWing=addCampusWing({x:.7,z:-6.7,width:18,depth:5.5,height:6.6,floors:2});
+  for(const [index,x] of [-6,-3,3,6].entries()){
+    const vent=new THREE.Group();
+    vent.position.set(.7+x,7.08,-6.95);
+    environmentScene.add(vent);
+    addEnvironmentBox(vent,environmentGeometries.unitBox,cityMaterials.metal,0,.12,0,1.05,.24,1.35);
+    for(let fin=0;fin<4;fin++){
+      addEnvironmentBox(vent,environmentGeometries.unitBox,cityMaterials.rubberTrim,-.34+fin*.22,.28,0,.045,.12,1.18);
+    }
+    if(index%2===0)addEnvironmentBox(vent,environmentGeometries.unitBox,cityMaterials.trim,0,.27,-.62,.75,.08,.08);
+  }
+  addCampusWing({x:-7.35,z:-.55,width:5.7,depth:12.3,height:9.6,floors:4,gabledRoof:true});
+  addCampusWing({x:7.15,z:-1.35,width:5.1,depth:10.7,height:6.4,floors:3});
+
+  const rotunda=new THREE.Group();
+  rotunda.position.set(.9,0,-3.85);
+  environmentScene.add(rotunda);
+  const rotundaWall=new THREE.Mesh(new THREE.CylinderGeometry(2.35,2.45,6.15,40,1,true,-Math.PI/2,Math.PI),cityMaterials.concrete);
+  rotundaWall.position.y=3.35;rotundaWall.castShadow=true;rotundaWall.receiveShadow=true;rotunda.add(rotundaWall);
+  const rotundaRoof=new THREE.Mesh(new THREE.CylinderGeometry(2.56,2.56,.3,40),cityMaterials.roof);
+  rotundaRoof.position.y=6.55;rotundaRoof.castShadow=true;rotunda.add(rotundaRoof);
+  const entryDoor=new THREE.Group();
+  entryDoor.position.set(0,0,1.43);
+  rotunda.add(entryDoor);
+  addEnvironmentBox(entryDoor,environmentGeometries.unitBox,cityMaterials.roof,0,1.65,0,1.6,3.3,.24);
+  addEnvironmentBox(entryDoor,environmentGeometries.unitBox,cityMaterials.carGlass,-.38,1.7,.14,.62,2.55,.05);
+  addEnvironmentBox(entryDoor,environmentGeometries.unitBox,cityMaterials.carGlass,.38,1.7,.14,.62,2.55,.05);
+  for(let index=0;index<7;index++){
+    const angle=Math.PI*(index+.5)/7;
+    const pillar=new THREE.Mesh(new THREE.CylinderGeometry(.13,.17,6.1,10),cityMaterials.trim);
+    pillar.position.set(2.52*Math.cos(angle),3.25,2.52*Math.sin(angle));
+    pillar.castShadow=true;rotunda.add(pillar);
+  }
+  for(const y of [1.35,3.35,5.45]){
+    const band=new THREE.Mesh(new THREE.CylinderGeometry(2.5,2.5,.13,40,1,true,-Math.PI/2,Math.PI),cityMaterials.trim);
+    band.position.y=y;rotunda.add(band);
+  }
+  const crest=new THREE.Mesh(new THREE.SphereGeometry(.38,20,16),cityMaterials.gold);
+  crest.position.set(.9,6.08,-1.48);crest.castShadow=true;environmentScene.add(crest);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.brick,.9,.16,-.45,5.5,.32,1.5);
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.brickLight,.9,.1,.35,6.2,.2,1.1);
+
+  const fountain=new THREE.Group();
+  fountain.position.set(.9,0,7.4);
+  environmentScene.add(fountain);
+  const basin=new THREE.Mesh(new THREE.CylinderGeometry(2.05,2.2,.38,32),cityMaterials.trim);
+  basin.position.y=.12;basin.castShadow=true;fountain.add(basin);
+  const water=new THREE.Mesh(new THREE.CircleGeometry(1.82,32),cityMaterials.water);
+  water.rotation.x=-Math.PI/2;water.position.y=.31;fountain.add(water);
+  const fountainCore=new THREE.Mesh(new THREE.CylinderGeometry(.16,.3,.85,12),cityMaterials.concrete);
+  fountainCore.position.y=.62;fountainCore.castShadow=true;fountain.add(fountainCore);
+  const upperBasin=new THREE.Mesh(new THREE.CylinderGeometry(.65,.9,.18,24),cityMaterials.trim);
+  upperBasin.position.y=.92;upperBasin.castShadow=true;fountain.add(upperBasin);
+  const upperWater=new THREE.Mesh(new THREE.CircleGeometry(.56,24),cityMaterials.water);
+  upperWater.rotation.x=-Math.PI/2;upperWater.position.y=1.03;fountain.add(upperWater);
+  for(let index=0;index<10;index++){
+    const angle=index*Math.PI*2/10;
+    const jet=new THREE.Mesh(new THREE.CylinderGeometry(.025,.045,.42,8),cityMaterials.water);
+    jet.position.set(Math.cos(angle)*.48,.63,Math.sin(angle)*.48);
+    fountain.add(jet);
+  }
+
+  [[-13,1,1.1],[-11,8,.95],[-13,12,.9],[-8,12,.85],[-5,11,.8],[5,12,.8],[9,12,.9],[13,8,1.05],[13,2,.95],[-14,-7,.9],[14,-7,.9],[-10,-10,.85],[10,-10,.9]].forEach(([x,z,size],index)=>addCityTree(x,z,size,index%3===0));
+  addGardenBed(-11,4.2,4,1.1);
+  addGardenBed(11,4.2,4,1.1);
+  addGardenBed(-10,10.2,4,1);
+  addGardenBed(10,10.2,4,1);
+  addGardenBed(-5,12,3,1);
+  addGardenBed(5,12,3,1);
+
+  for(const [left,right] of [[-17,-1.5],[1.5,17]]){
+    const span=right-left;
+    for(let x=left;x<=right;x+=.48){
+      addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.metal,x,.62,15, .045,1.1,.045);
+    }
+    for(const y of [.22,.68,1.18]){
+      addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.metal,(left+right)/2,y,15,span,.065,.065);
+    }
+    for(let x=left;x<=right;x+=3.4){
+      addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.brick,x,.75,15,.36,1.55,.36);
+    }
+  }
+  for(const x of [-.76,.76]){
+    addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.brick,x,.78,15,.18,1.55,.22);
+    for(let offset=-.62;offset<=.62;offset+=.3){
+      addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.metal,x+offset,.62,15,.045,1.1,.045);
+    }
+    for(const y of [.22,.68,1.18]){
+      addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.metal,x,y,15,1.45,.065,.065);
+    }
+  }
+  for(const [x,z] of [[-17,8],[17,8],[-17,2],[17,2]]){
+    addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.metal,x,.55,11,.06,1.05,8);
+    for(let offset=-3.5;offset<=3.5;offset+=.48){
+      addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.metal,x,.62,11+offset,.045,1.1,.045);
+    }
+  }
+  for(const [x,z,rotation] of [[-6,9,0],[6,9,Math.PI],[-11,4,Math.PI/2],[11,4,-Math.PI/2]]){
+    const bench=new THREE.Group();
+    bench.position.set(x,0,z);bench.rotation.y=rotation;environmentScene.add(bench);
+    addEnvironmentBox(bench,environmentGeometries.unitBox,cityMaterials.brickLight,0,.48,0,1.55,.12,.42);
+    addEnvironmentBox(bench,environmentGeometries.unitBox,cityMaterials.metal,-.58,.22,-.12,.1,.48,.1);
+    addEnvironmentBox(bench,environmentGeometries.unitBox,cityMaterials.metal,.58,.22,-.12,.1,.48,.1);
+  }
+  for(const x of [-15,15]){
+    addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.trim,x,.07,15,.7,.25,.7);
+    const lamp=new THREE.Mesh(new THREE.CylinderGeometry(.045,.07,3.3,8),cityMaterials.metal);
+    lamp.position.set(x,1.75,13.5);environmentScene.add(lamp);
+    const lampHead=new THREE.Mesh(new THREE.BoxGeometry(.42,.12,.22),cityMaterials.litWindow);
+    lampHead.position.set(x,3.42,13.5);environmentScene.add(lampHead);
+  }
+  addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.road,0,-.14,18,65,.16,8);
+  for(const x of [-8.2,-2.7,2.7,8.2]){
+    addEnvironmentBox(environmentScene,environmentGeometries.unitBox,cityMaterials.trim,x,-.045,18, .08,.025,4.4);
+  }
+  [-5.4,0,5.4].forEach((x,index)=>addCampusCar(x,18,index===0?0xd4ac22:index===1?0x4c79a5:0x38485c));
+
+  const carport=new THREE.Group();
+  carport.position.set(13,0,1);
+  environmentScene.add(carport);
+  for(const x of [-3.6,3.6]){
+    addEnvironmentBox(carport,environmentGeometries.unitBox,cityMaterials.trim,x,2.1,0,.22,4.2,.22);
+  }
+  const canopy=new THREE.Mesh(new THREE.BoxGeometry(8, .28, 5.4),cityMaterials.roof);
+  canopy.position.set(0,4.1,0);canopy.rotation.z=-.06;canopy.castShadow=true;carport.add(canopy);
+  addCampusCar(12,1,0x405c86);
+  addCampusCar(15,1,0x405c86);
+
+  const guardhouse=new THREE.Group();
+  guardhouse.position.set(15,0,9);
+  environmentScene.add(guardhouse);
+  addEnvironmentBox(guardhouse,environmentGeometries.unitBox,cityMaterials.concrete,0,1.3,0,4.2,2.6,3.7);
+  addEnvironmentBox(guardhouse,environmentGeometries.unitBox,cityMaterials.roof,0,2.72,0,4.5,.28,4);
+  addEnvironmentBox(guardhouse,environmentGeometries.unitBox,cityMaterials.trim,0,.2,1.9,4.3,.4,.18);
+  for(const x of [-1.25,1.25]){
+    addEnvironmentBox(guardhouse,environmentGeometries.unitBox,cityMaterials.trim,x,1.7,1.9,.95,1.15,.12);
+    addEnvironmentBox(guardhouse,environmentGeometries.unitBox,cityMaterials.darkWindow,x,1.7,1.98,.75,.95,.05);
+  }
+}
+buildSurroundings();
+CAMS.forEach(c=>c.f=c.p[1]<2.05?0:c.p[1]<4.1?1:2);
+const cameraGrid=document.getElementById('cameraGrid');
+const cameraBrowserList=document.getElementById('cameraBrowserList');
+const cameraLayoutDimensions={4:[2,2],8:[4,2],12:[4,3],36:[6,6]};
+let selectedCameraTileIndex=0;
+function cameraStatusText(cameraId){
+  if(cameraStatuses[cameraId]===true)return t('camera.live');
+  if(cameraStatuses[cameraId]===false)return t('camera.offline');
+  return t('camera.unknown');
+}
+function setSelectedCamera(cameraId){
+  const index=cameraTileIds.indexOf(cameraId);
+  if(index<0){
+    const emptyIndex=cameraTileIds.findIndex(id=>!id);
+    selectedCameraTileIndex=emptyIndex>=0?emptyIndex:Math.min(selectedCameraTileIndex,cameraLayoutSize-1);
+    cameraTileIds[selectedCameraTileIndex]=cameraId;
+  }else{
+    selectedCameraTileIndex=index;
+  }
+  selectedCameraId=cameraId;
+  renderCameraBrowser();
+  renderCameraGrid();
+}
+function renderCameraBrowser(){
+  const buttons=CAMS.map(camera=>{
+    const button=document.createElement('button');
+    button.type='button';
+    button.className=`camera-browser-item${camera.id===selectedCameraId?' selected':''}`;
+    button.dataset.cameraId=camera.id;
+    button.dataset.online=String(cameraStatuses[camera.id]===true);
+    button.setAttribute('aria-pressed',String(camera.id===selectedCameraId));
+    button.setAttribute('aria-label',`${camera.id}: ${translateCameraName(camera)}. ${t('camera.open')}`);
+    const indicator=document.createElement('span');
+    indicator.className='camera-browser-indicator';
+    const label=document.createElement('span');
+    label.className='camera-browser-label';
+    const name=document.createElement('strong');
+    name.textContent=`${camera.id} · ${translateCameraName(camera)}`;
+    const status=document.createElement('small');
+    status.textContent=cameraStatusText(camera.id);
+    label.append(name,status);
+    button.append(indicator,label);
+    button.addEventListener('click',()=>setSelectedCamera(camera.id));
+    return button;
+  });
+  cameraBrowserList.replaceChildren(...buttons);
+}
+function renderCameraGrid(){
+  const [columns,rows]=cameraLayoutDimensions[cameraLayoutSize];
+  cameraGrid.style.setProperty('--camera-columns',String(columns));
+  cameraGrid.style.setProperty('--camera-rows',String(rows));
+  document.querySelectorAll('[data-camera-layout]').forEach(button=>{
+    const selected=Number(button.dataset.cameraLayout)===cameraLayoutSize;
+    button.classList.toggle('selected',selected);
+    button.setAttribute('aria-pressed',String(selected));
+  });
+  const tiles=Array.from({length:cameraLayoutSize},(_,index)=>{
+    const camera=CAMS.find(item=>item.id===cameraTileIds[index]);
+    const tile=document.createElement('article');
+    tile.className=`camera-tile${camera&&camera.id===selectedCameraId?' selected':''}`;
+    tile.dataset.cameraId=camera?.id||'';
+    if(!camera){
+      tile.classList.add('camera-empty');
+      const emptyTitle=document.createElement('strong');
+      emptyTitle.textContent=t('camera.tileEmpty');
+      const emptyDescription=document.createElement('span');
+      emptyDescription.textContent=t('camera.waiting');
+      tile.append(emptyTitle,emptyDescription);
+      return tile;
+    }
+    tile.dataset.online=String(cameraStatuses[camera.id]===true);
+    tile.tabIndex=0;
+    tile.setAttribute('role','button');
+    tile.setAttribute('aria-label',`${camera.id} · ${translateCameraName(camera)}`);
+    const image=document.createElement('img');
+    image.alt=`${camera.id} · ${translateCameraName(camera)}`;
+    image.src=`${API_HTTP}/cameras/${encodeURIComponent(camera.id)}/stream`;
+    image.onerror=()=>{
+      image.hidden=true;
+      tile.dataset.online='false';
+      const status=tile.querySelector('.camera-tile-status');
+      if(status)status.textContent=t('camera.offline');
+    };
+    const header=document.createElement('div');
+    header.className='camera-tile-header';
+    const name=document.createElement('span');
+    name.textContent=`${camera.id} · ${translateCameraName(camera)}`;
+    const status=document.createElement('span');
+    status.className='camera-tile-status';
+    status.textContent=cameraStatusText(camera.id);
+    header.append(name,status);
+    tile.append(image,header);
+    tile.addEventListener('click',()=>setSelectedCamera(camera.id));
+    tile.addEventListener('keydown',event=>{
+      if(event.key==='Enter'||event.key===' '){
+        event.preventDefault();
+        setSelectedCamera(camera.id);
+      }
+    });
+    return tile;
+  });
+  cameraGrid.replaceChildren(...tiles);
+}
+function resizeCameraLayout(size){
+  cameraLayoutSize=size;
+  cameraTileIds=cameraTileIds.slice(0,size);
+  const included=new Set(cameraTileIds.filter(Boolean));
+  for(let index=0;index<size;index++){
+    if(!cameraTileIds[index]){
+      const nextCamera=CAMS.find(camera=>!included.has(camera.id));
+      cameraTileIds[index]=nextCamera?.id||null;
+      if(nextCamera)included.add(nextCamera.id);
+    }
+  }
+  if(!cameraTileIds.includes(selectedCameraId)){
+    selectedCameraId=cameraTileIds.find(Boolean)||null;
+    selectedCameraTileIndex=Math.max(0,cameraTileIds.indexOf(selectedCameraId));
+  }
+  renderCameraBrowser();
+  renderCameraGrid();
+}
+async function refreshCameraStatuses(){
+  const message=document.getElementById('cameraViewMessage');
+  try{
+    const response=await fetch(`${API_HTTP}/cameras`,{credentials:'include'});
+    if(!response.ok){
+      message.textContent=response.status===401?t('auth.sessionExpired'):t('camera.statusUnavailable');
+      return;
+    }
+    const result=await response.json();
+    cameraStatuses=Object.fromEntries(
+      CAMS.map(camera=>[camera.id,result.status?.[camera.id]===true])
+    );
+    const online=Object.values(cameraStatuses).filter(Boolean).length;
+    message.textContent=t('camera.statusCount').replace('{online}',String(online)).replace('{total}',String(CAMS.length));
+    renderCameraBrowser();
+    cameraGrid.querySelectorAll('.camera-tile[data-camera-id]').forEach(tile=>{
+      const cameraId=tile.dataset.cameraId;
+      tile.dataset.online=String(cameraStatuses[cameraId]===true);
+      const status=tile.querySelector('.camera-tile-status');
+      if(status)status.textContent=cameraStatusText(cameraId);
+    });
+  }catch(error){
+    message.textContent=t('camera.statusUnavailable');
+  }
+}
+function showCameraView(){
+  if(!cameraTileIds.length){
+    cameraTileIds=Array.from({length:cameraLayoutSize},(_,index)=>CAMS[index]?.id||null);
+    selectedCameraId=cameraTileIds.find(Boolean)||null;
+  }
+  renderCameraBrowser();
+  renderCameraGrid();
+  refreshCameraStatuses();
+  if(!cameraStatusTimer)cameraStatusTimer=setInterval(refreshCameraStatuses,5000);
+}
+function hideCameraView(){
+  if(cameraStatusTimer){
+    clearInterval(cameraStatusTimer);
+    cameraStatusTimer=null;
+  }
+  cameraGrid.replaceChildren();
+}
+document.querySelector('.camera-layout-options').addEventListener('click',event=>{
+  const button=event.target.closest('[data-camera-layout]');
+  if(button)resizeCameraLayout(Number(button.dataset.cameraLayout));
+});
+const dashboard=document.getElementById('dashboard');
+document.getElementById('floorCount').textContent=String(FG.length);
+document.getElementById('roomCount').textContent=String(R.length*FG.length);
+document.getElementById('cameraCount').textContent=String(CAMS.length);
+function renderDashboardLists(){
+  document.getElementById('floorList').innerHTML=`<div class="floor-row"><div><div class="floor-name">${t('floors.third')}</div><div class="floor-detail">${t('floor.detail')}</div></div><span class="status-badge">${R.length} ${t('floor.rooms')}</span></div>`;
+  document.getElementById('cameraList').innerHTML=CAMS.map(camera=>`<div class="camera-row"><div><div class="camera-name">${camera.id} · ${translateCameraName(camera)}</div><div class="camera-detail">${t('camera.connectionUnknown')}</div></div><span class="status-badge pending">${t('camera.unknown')}</span></div>`).join('');
+}
+renderDashboardLists();
+const markers=[],heats=[],counts={};
+CAMS.forEach((c,i)=>{
+  const m=new THREE.Mesh(new THREE.SphereGeometry(.28,16,16),new THREE.MeshBasicMaterial({color:0xffe14d}));
+  m.position.set(...c.p);m.userData.i=i;scene.add(m);markers.push(m);
+  const ring=new THREE.Mesh(new THREE.RingGeometry(.4,.5,32),new THREE.MeshBasicMaterial({color:0xffe14d,side:2,transparent:true,opacity:.7}));
+  ring.position.set(...c.p);ring.lookAt(cam.position);m.userData.ring=ring;scene.add(ring);
+  const h=new THREE.Mesh(new THREE.CircleGeometry(1,40),new THREE.MeshBasicMaterial({color:0x00ff66,transparent:true,opacity:.35,blending:THREE.AdditiveBlending,depthWrite:false}));
+  h.rotation.x=-Math.PI/2;h.position.set(c.p[0],[.05,2.1,4.15][c.f],c.p[2]);scene.add(h);heats.push(h);counts[i]=0;
+});
+
+// heatmap yangilash (demo: tasodifiy; real: backend /ws)
+function updHeat(){
+  CAMS.forEach((_,i)=>{if(!window.LIVE)counts[i]=Math.max(0,Math.round(counts[i]*.5+Math.random()*14*.5));
+    const t=Math.min(counts[i]/12,1),h=heats[i];h.material.color.setHSL(.33*(1-t),1,.5);h.scale.setScalar(1.2+t*2.5);h.visible=currentPage!=="3D ko'rinish"&&currentPage!=='Switch'&&currentPage!=='Telefonlar'&&currentPage!=='Kameralar'&&(focus<0||CAMS[i].f==focus)});
+}
+setInterval(updHeat,2000);updHeat();
+
+// orbit (qo'lda)
+let th=.8,ph=1.0,r=30,viewTargetZ=-2,drag=null,moved=0;
+const el=ren.domElement;
+el.addEventListener('pointerdown',e=>{drag=[e.clientX,e.clientY];moved=0});
+addEventListener('pointerup',e=>{if(drag&&moved<5)pick(e);drag=null});
+addEventListener('pointermove',e=>{if(!drag)return;const dx=e.clientX-drag[0],dy=e.clientY-drag[1];moved+=Math.abs(dx)+Math.abs(dy);th-=dx*.006;ph=Math.min(1.5,Math.max(.2,ph-dy*.005));drag=[e.clientX,e.clientY]});
+el.addEventListener('wheel',e=>{r=Math.min(45,Math.max(10,r+e.deltaY*.02))});
+let pinch=0;el.addEventListener('touchmove',e=>{if(e.touches.length==2){const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX,e.touches[0].clientY-e.touches[1].clientY);if(pinch)r=Math.min(45,Math.max(10,r-(d-pinch)*.05));pinch=d}},{passive:true});
+el.addEventListener('touchend',()=>pinch=0);
+
+// kamera bosilganda
+const ray=new THREE.Raycaster(),mouse=new THREE.Vector2();let sel=-1,face=false;
+function pick(e){const b=el.getBoundingClientRect();mouse.set((e.clientX-b.left)/b.width*2-1,-(e.clientY-b.top)/b.height*2+1);
+  ray.setFromCamera(mouse,cam);
+  if(currentPage==='Telefonlar'){
+    const phoneHit=ray.intersectObjects(phoneMeshes,true)[0];
+    if(phoneHit){
+      let device=phoneHit.object;
+      while(device.parent&&device.parent!==phoneScene)device=device.parent;
+      document.getElementById('phoneRoom').dataset.location=`${device.userData.floor}-${device.userData.room}`;
+      document.getElementById('phoneRoom').textContent=phoneLabel(device);
+      document.getElementById('phoneInfo').style.display='block';
+    }
+    return;
+  }
+  const hit=ray.intersectObjects(markers.filter(m=>m.visible).map(m=>{m.scale.setScalar(1.8);return m}))[0];
+  markers.forEach(m=>m.scale.setScalar(1));if(hit)openCam(hit.object.userData.i)}
+function openCam(i,f){sel=i;face=!!f;document.getElementById('panel').style.display='block';
+  document.getElementById('pt').textContent=CAMS[i].id+' · '+translateCameraName(CAMS[i])}
+document.getElementById('x').onclick=()=>{sel=-1;face=false;document.getElementById('panel').style.display='none'};
+// soxta video (demo): real loyihada <video> + WebRTC/HLS
+const fc=document.getElementById('feed'),fx=fc.getContext('2d');
+const ppl=Array.from({length:10},()=>({x:Math.random()*320,y:60+Math.random()*100,vx:(Math.random()-.5)*1.4}));
+function drawFeed(){
+  fx.fillStyle='#04070d';fx.fillRect(0,0,320,180);fx.strokeStyle='#12305a';
+  for(let x=0;x<320;x+=32){fx.beginPath();fx.moveTo(x,0);fx.lineTo(x,180);fx.stroke()}
+  const n=Math.min(10,counts[sel]||3);
+  ppl.slice(0,n).forEach((p,k)=>{p.x+=p.vx;if(p.x<0||p.x>320)p.vx*=-1;
+    fx.fillStyle='#4aa3ff';fx.beginPath();fx.arc(p.x,p.y-14,5,0,7);fx.fill();fx.fillRect(p.x-5,p.y-8,10,20);
+    fx.strokeStyle='#3dff8a';fx.strokeRect(p.x-9,p.y-22,18,44);
+    if(face&&k==0){fx.strokeStyle='#ff2bd6';fx.lineWidth=2;fx.strokeRect(p.x-12,p.y-26,24,24);fx.fillStyle='#ff2bd6';fx.fillText(t('feed.faceId'),p.x-30,p.y-30);fx.lineWidth=1}});
+  document.getElementById('pi').textContent=`${t('feed.people')}: ${n} · ${face?'⚠ '+t('feed.personDetected'):t('feed.normal')}`;
+}
+
+// qavatni alohida ochish
+function setFocus(k){
+  focus=k;
+  FG.forEach((g,i)=>{g.visible=k<0||i==k;g.children[0].visible=k<0;IN[i].visible=(i==k)});
+  CAMS.forEach((c,i)=>{const v=k<0||c.f==k;markers[i].visible=v;markers[i].userData.ring.visible=v});
+  ty=k<0?2.5:[1,3.05,5.1][k];
+  if(k>=0){r=20;ph=.85}else{r=30;ph=1.0}
+  document.querySelectorAll('#fl button').forEach(b=>b.classList.toggle('on',+b.dataset.k===k));
+  if(sel>=0&&k>=0&&CAMS[sel].f!=k)document.getElementById('x').click();
+  updHeat();
+}
+document.querySelectorAll('#fl button').forEach(b=>b.onclick=()=>setFocus(+b.dataset.k));
+document.querySelectorAll('.nav button').forEach(b=>b.addEventListener('click',()=>{
+  const page=b.dataset.page;
+  currentPage=page;
+  viewTargetZ=-2;
+  scene.background.set(0x05060f);
+  scene.fog.color.set(0x05060f);
+  scene.fog.density=.02;
+  skyDome.visible=false;
+  hemisphereLight.color.set(0x9ccfff);
+  hemisphereLight.groundColor.set(0x10111b);
+  hemisphereLight.intensity=.8;
+  keyLight.color.set(0xc9e8ff);
+  keyLight.intensity=1.25;
+  rimLight.intensity=16;
+  ren.toneMappingExposure=1;
+  document.querySelectorAll('.nav button').forEach(item=>{
+    const active=item===b;
+    item.classList.toggle('on',active);
+    if(active)item.setAttribute('aria-current','page');
+    else item.removeAttribute('aria-current');
+  });
+  const isHome=page==='Bosh sahifa';
+  const isBuildingView=page==='Neon'||page==="3D ko'rinish";
+  const isCameras=page==='Kameralar';
+  const isSwitch=page==='Switch';
+  const isPhones=page==='Telefonlar';
+  const isUsers=page==='Foydalanuvchilar'&&Boolean(currentUser?.is_admin);
+  const hasDashboard=isHome||isBuildingView;
+  document.body.classList.toggle('dashboard-active',isHome);
+  document.body.classList.toggle('users-active',isUsers);
+  document.body.classList.toggle('cameras-active',isCameras);
+  dashboard.style.display=isHome?'block':'none';
+  document.getElementById('module').style.display=hasDashboard||isSwitch||isPhones||isUsers||isCameras?'none':'flex';
+  document.getElementById('switchView').style.display=isSwitch?'block':'none';
+  document.getElementById('phoneView').style.display=isPhones?'block':'none';
+  document.getElementById('usersView').style.display=isUsers?'block':'none';
+  document.getElementById('camerasView').style.display=isCameras?'block':'none';
+  if(isCameras)showCameraView();
+  else hideCameraView();
+  document.getElementById('phoneInfo').style.display='none';
+  rackScene.visible=isSwitch;
+  phoneScene.visible=isPhones;
+  environmentScene.visible=false;
+  grid.visible=true;
+  FG.forEach(group=>group.visible=!isSwitch&&!isPhones&&!isCameras&&(focus<0||FG.indexOf(group)===focus));
+  IN.forEach((group,index)=>group.visible=!isSwitch&&!isCameras&&(isPhones||index===focus));
+  markers.forEach(marker=>{marker.visible=!isSwitch&&!isPhones&&!isCameras&&(focus<0||CAMS[marker.userData.i].f===focus);marker.userData.ring.visible=marker.visible});
+  heats.forEach(heat=>{heat.visible=!isSwitch&&!isPhones&&!isCameras&&(focus<0||CAMS[heats.indexOf(heat)].f===focus)});
+  if(isSwitch){ty=4.1;cy=4.1;r=25;ph=.95;th=.8}
+  if(isPhones){ty=2.2;cy=2.2;r=27;ph=.82;th=.8}
+  if(isBuildingView){
+    setFocus(-1);
+    setBuildingStyle(page==='Neon'?'neon':'realistic');
+    if(page==="3D ko'rinish"){r=42;ph=1.34;th=.45;viewTargetZ=4.5;ty=2;cy=2}
+  }
+  if(isSwitch||isPhones||isCameras||page==="3D ko'rinish")document.getElementById('fl').style.display='none';
+  else document.getElementById('fl').style.display='flex';
+  if(!hasDashboard){
+    const pageKeys={"Bo'limlar":"nav.sections","Kameralar":"nav.cameras","Tarmoqlar":"nav.networks","Eshiklar":"nav.doors"};
+    document.getElementById('moduleTitle').textContent=t(pageKeys[page]||'nav.home');
+  }
+  if(page==='Bosh sahifa')setFocus(-1);
+  if(page==="Bo'limlar")setFocus(-1);
+  if(isUsers)loadUsers();
+}));
+// animatsiya
+function loop(t){
+  cam.position.set(r*Math.sin(ph)*Math.sin(th),r*Math.cos(ph)+2,r*Math.sin(ph)*Math.cos(th));cy+=(ty-cy)*.08;cam.lookAt(0,cy,viewTargetZ);
+  if(skyDome.visible)skyDome.position.copy(cam.position);
+  portLeds.forEach(({mesh,phase})=>{const pulse=Math.sin(t*.006+phase);mesh.visible=pulse>-.35;mesh.scale.setScalar(.8+Math.max(0,pulse)*.55)});
+  phoneScreenMat.emissiveIntensity=1.1+Math.sin(t*.004)*.4;
+  markers.forEach((m,i)=>{const s=1+.25*Math.sin(t*.005+i);const hot=(i==sel&&face);
+    m.material.color.set(hot?0xff2bd6:0xffe14d);m.userData.ring.material.color.set(hot?0xff2bd6:0xffe14d);
+    m.userData.ring.scale.setScalar(s*(hot?1.8:1));m.userData.ring.lookAt(cam.position)});
+  if(sel>=0)drawFeed();
+  ren.render(scene,cam);requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+
+// ===== Administrator sessiyasi va himoyalangan backend ulanishi =====
+const API_HOST=location.protocol==='file:'?'127.0.0.1':location.hostname;
+const API_HTTP=`${location.protocol==='https:'?'https':'http'}://${API_HOST}:8000`;
+const API_WS=`${location.protocol==='https:'?'wss':'ws'}://${API_HOST}:8000/ws`;
+let authenticated=false;
+let wsConnection=null;
+let loginMessageKey='';
+
+const loginSnowCanvas=document.getElementById('loginSnow');
+const loginSnowContext=loginSnowCanvas.getContext('2d');
+const loginSnowMotion=window.matchMedia('(prefers-reduced-motion: reduce)');
+let loginSnowflakes=[];
+let loginSnowFrame=0;
+let loginSnowRunning=false;
+let loginSnowLastFrame=0;
+
+function resizeLoginSnow(){
+  const bounds=loginSnowCanvas.getBoundingClientRect();
+  const pixelRatio=Math.min(window.devicePixelRatio||1,1.5);
+  loginSnowCanvas.width=Math.round(bounds.width*pixelRatio);
+  loginSnowCanvas.height=Math.round(bounds.height*pixelRatio);
+  loginSnowContext.setTransform(pixelRatio,0,0,pixelRatio,0,0);
+  loginSnowflakes=Array.from({length:Math.min(150,Math.ceil(bounds.width*bounds.height/8500))},()=>({
+    x:Math.random()*bounds.width,
+    y:Math.random()*bounds.height,
+    radius:.7+Math.random()*2.2,
+    speed:24+Math.random()*48,
+    drift:8+Math.random()*20,
+    phase:Math.random()*Math.PI*2,
+    opacity:.28+Math.random()*.62
+  }));
+}
+
+function drawLoginSnow(timestamp){
+  if(!loginSnowRunning||document.getElementById('loginScreen').hidden||document.hidden)return;
+  const bounds=loginSnowCanvas.getBoundingClientRect();
+  if(loginSnowCanvas.width===0||Math.abs(loginSnowCanvas.width-Math.round(bounds.width*Math.min(window.devicePixelRatio||1,1.5)))>2){
+    resizeLoginSnow();
+  }
+  const elapsed=loginSnowLastFrame?Math.min((timestamp-loginSnowLastFrame)/1000,.05):0;
+  loginSnowLastFrame=timestamp;
+  loginSnowContext.clearRect(0,0,bounds.width,bounds.height);
+  loginSnowflakes.forEach(flake=>{
+    flake.y+=flake.speed*elapsed;
+    flake.x+=Math.sin(timestamp*.00045+flake.phase)*flake.drift*elapsed;
+    if(flake.y-flake.radius>bounds.height){
+      flake.y=-flake.radius;
+      flake.x=Math.random()*bounds.width;
+    }
+    if(flake.x<-4)flake.x=bounds.width+4;
+    else if(flake.x>bounds.width+4)flake.x=-4;
+    loginSnowContext.beginPath();
+    loginSnowContext.fillStyle=`rgba(235,248,255,${flake.opacity})`;
+    loginSnowContext.shadowColor='rgba(190,230,255,.55)';
+    loginSnowContext.shadowBlur=flake.radius>2?5:2;
+    loginSnowContext.arc(flake.x,flake.y,flake.radius,0,Math.PI*2);
+    loginSnowContext.fill();
+  });
+  loginSnowFrame=requestAnimationFrame(drawLoginSnow);
+}
+
+function startLoginSnow(){
+  if(loginSnowRunning||loginSnowMotion.matches)return;
+  loginSnowRunning=true;
+  resizeLoginSnow();
+  loginSnowLastFrame=0;
+  loginSnowFrame=requestAnimationFrame(drawLoginSnow);
+}
+
+function stopLoginSnow(){
+  loginSnowRunning=false;
+  cancelAnimationFrame(loginSnowFrame);
+  loginSnowContext.clearRect(0,0,loginSnowCanvas.width,loginSnowCanvas.height);
+}
+
+window.addEventListener('resize',()=>{
+  if(loginSnowRunning)resizeLoginSnow();
+});
+document.addEventListener('visibilitychange',()=>{
+  if(document.hidden)stopLoginSnow();
+  else if(!document.getElementById('loginScreen').hidden)startLoginSnow();
+});
+loginSnowMotion.addEventListener('change',()=>{
+  if(loginSnowMotion.matches)stopLoginSnow();
+  else if(!document.getElementById('loginScreen').hidden)startLoginSnow();
+});
+
+function updateLoginClock(){
+  const now=new Date();
+  const hour=String(now.getHours()).padStart(2,'0');
+  const minute=String(now.getMinutes()).padStart(2,'0');
+  const second=String(now.getSeconds()).padStart(2,'0');
+  const dateLabel=document.getElementById('loginClockDate');
+  const hourNode=document.getElementById('loginClockHour');
+  const minuteNode=document.getElementById('loginClockMinute');
+  const secondNode=document.getElementById('loginClockSecond');
+  const updateDigit=(window,digit)=>{
+    if(window.classList.contains('rolling')){
+      window.dataset.pendingValue=digit;
+      return;
+    }
+    if(window.dataset.value===digit)return;
+    const current=window.querySelector('.clock-digit-current');
+    const flap=document.createElement('span');
+    flap.className='clock-digit-flap';
+    flap.textContent=current.textContent;
+    window.append(flap);
+    let completed=false;
+    const finish=()=>{
+      if(completed)return;
+      completed=true;
+      flap.remove();
+      current.textContent=digit;
+      window.classList.remove('rolling');
+      window.dataset.value=digit;
+      const pendingValue=window.dataset.pendingValue;
+      delete window.dataset.pendingValue;
+      if(pendingValue&&pendingValue!==digit)requestAnimationFrame(()=>updateDigit(window,pendingValue));
+    };
+    flap.addEventListener('transitionend',event=>{
+      if(event.propertyName==='transform')finish();
+    });
+    current.textContent=digit;
+    void flap.offsetWidth;
+    window.classList.add('rolling');
+    setTimeout(finish,550);
+  };
+  const updatePair=(container,value)=>{
+    if(!container)return;
+    if(container.dataset.initialized!=='true'){
+      container.replaceChildren();
+      container.dataset.initialized='true';
+    }
+    Array.from(value).forEach((digit,index)=>{
+      let window=container.children[index];
+      if(!window){
+        window=document.createElement('span');
+        window.className='clock-digit-window';
+        const current=document.createElement('span');
+        current.className='clock-digit-current';
+        current.textContent=digit;
+        window.dataset.value=digit;
+        window.append(current);
+        container.append(window);
+        return;
+      }
+      updateDigit(window,digit);
+    });
+  };
+  updatePair(hourNode,hour);
+  updatePair(minuteNode,minute);
+  updatePair(secondNode,second);
+  if(dateLabel){
+    const weekdays=['Yakshanba','Dushanba','Seshanba','Chorshanba','Payshanba','Juma','Shanba'];
+    const months=['Yanvar','Fevral','Mart','Aprel','May','Iyun','Iyul','Avgust','Sentabr','Oktabr','Noyabr','Dekabr'];
+    const weekday=weekdays[now.getDay()];
+    const day=now.getDate();
+    const month=months[now.getMonth()];
+    const year=now.getFullYear();
+    dateLabel.textContent=`${weekday} ${day} - ${month} ${year} - yil`;
+  }
+}
+
+function userInitials(name){
+  return (name||'?').trim().split(/\s+/).slice(0,2).map(part=>part.charAt(0).toLocaleUpperCase()).join('')||'?';
+}
+function renderUserProfile(){
+  const image=document.getElementById('userAvatar');
+  const fallback=document.getElementById('userAvatarFallback');
+  const name=document.getElementById('userDisplayName');
+  if(!currentUser){name.textContent='';return}
+  name.textContent=currentUser.display_name;
+  fallback.textContent=userInitials(currentUser.display_name);
+  fallback.hidden=Boolean(currentUser.avatar_url);
+  image.hidden=!currentUser.avatar_url;
+  image.alt=currentUser.display_name;
+  if(currentUser.avatar_url){
+    image.src=`${API_HTTP}${currentUser.avatar_url}`;
+    image.onerror=()=>{image.hidden=true;fallback.hidden=false};
+  }else{
+    image.removeAttribute('src');
+    image.onerror=null;
+  }
+}
+
+function renderUsers(users){
+  const list=document.getElementById('usersList');
+  const rows=users.map(user=>{
+    const row=document.createElement('article');
+    row.className='user-row';
+    const avatar=user.avatar_url?document.createElement('img'):document.createElement('div');
+    avatar.className=user.avatar_url?'user-avatar':'user-avatar user-avatar-fallback';
+    if(user.avatar_url){
+      avatar.src=`${API_HTTP}${user.avatar_url}`;
+      avatar.alt=user.display_name;
+    }else{
+      avatar.textContent=userInitials(user.display_name);
+      avatar.setAttribute('aria-hidden','true');
+    }
+    const info=document.createElement('div');
+    info.className='user-row-info';
+    const displayName=document.createElement('div');
+    displayName.className='user-row-name';
+    displayName.textContent=user.display_name;
+    const username=document.createElement('div');
+    username.className='user-row-login';
+    username.textContent=`${user.username} · ${t(user.is_admin?'users.admin':'users.member')}`;
+    info.append(displayName,username);
+    row.append(avatar,info);
+    return row;
+  });
+  if(!rows.length){
+    const empty=document.createElement('p');
+    empty.className='users-message';
+    empty.textContent=t('users.noUsers');
+    rows.push(empty);
+  }
+  list.replaceChildren(...rows);
+}
+
+async function loadUsers(){
+  const message=document.getElementById('usersMessage');
+  try{
+    const response=await fetch(`${API_HTTP}/users`,{credentials:'include'});
+    if(!response.ok){
+      message.textContent=response.status===403?t('users.forbidden'):t('users.loadFailed');
+      message.classList.add('error');
+      return false;
+    }
+    const result=await response.json();
+    renderUsers(result.users);
+    message.textContent='';
+    message.classList.remove('error');
+    return true;
+  }catch(error){
+    message.textContent=t('users.connectionFailed');
+    message.classList.add('error');
+    return false;
+  }
+}
+
+document.getElementById('togglePassword').addEventListener('click',event=>{
+  const passwordInput=document.getElementById('loginPassword');
+  const toggle=event.currentTarget;
+  const showPassword=passwordInput.type==='password';
+  passwordInput.type=showPassword?'text':'password';
+  toggle.setAttribute('aria-pressed',String(showPassword));
+  toggle.setAttribute('aria-label',t(showPassword?'auth.hidePassword':'auth.showPassword'));
+  toggle.title=toggle.getAttribute('aria-label');
+  toggle.innerHTML=showPassword
+    ?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3l18 18"></path><path d="M10.6 10.6a2 2 0 002.8 2.8"></path><path d="M9.9 5.2A10.7 10.7 0 0112 5c6.4 0 10 7 10 7a15.7 15.7 0 01-3 3.8"></path><path d="M6.2 6.2C3.5 8 2 12 2 12s3.6 7 10 7a10.7 10.7 0 004-.8"></path></svg>'
+    :'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg>';
+});
+
+function showLogin(message='',translationKey=''){
+  authenticated=false;
+  loginMessageKey=translationKey;
+  document.body.classList.add('locked');
+  document.getElementById('loginScreen').hidden=false;
+  startLoginSnow();
+  document.getElementById('loginMessage').textContent=message;
+  window.LIVE=false;
+}
+
+function enterApplication(user){
+  authenticated=true;
+  currentUser=user;
+  renderUserProfile();
+  document.getElementById('usersNav').hidden=!currentUser?.is_admin;
+  document.body.classList.remove('locked');
+  document.getElementById('loginScreen').hidden=true;
+  stopLoginSnow();
+  if(currentPage==='Foydalanuvchilar'&&!currentUser?.is_admin){
+    document.querySelector('[data-page="Bosh sahifa"]').click();
+  }
+  connect();
+}
+
+async function checkAuthentication(){
+  updateLoginClock();
+  setInterval(updateLoginClock,1000);
+  try{
+    const response=await fetch(`${API_HTTP}/auth/me`,{credentials:'include'});
+    if(response.ok){
+      const session=await response.json();
+      enterApplication(session.user);
+      return;
+    }
+    showLogin(t('auth.enterCredentials'),'auth.enterCredentials');
+  }catch(error){
+    showLogin(t('auth.backendDown'),'auth.backendDown');
+  }
+}
+
+document.getElementById('loginForm').addEventListener('submit',async event=>{
+  event.preventDefault();
+  const submit=document.getElementById('loginSubmit');
+  const message=document.getElementById('loginMessage');
+  submit.disabled=true;
+  loginMessageKey='auth.checking';
+  message.textContent=t('auth.checking');
+  try{
+    const response=await fetch(`${API_HTTP}/auth/login`,{
+      method:'POST',
+      credentials:'include',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({
+        username:document.getElementById('loginUsername').value,
+        password:document.getElementById('loginPassword').value
+      })
+    });
+    const result=await response.json();
+    if(!response.ok)throw new Error(result.detail||t('auth.loginFailed'));
+    document.getElementById('loginPassword').value='';
+    loginMessageKey='';
+    enterApplication(result.user);
+  }catch(error){
+    loginMessageKey=error instanceof TypeError?'auth.connectionFailed':'';
+    message.textContent=error instanceof TypeError
+      ?t('auth.connectionFailed')
+      :error.message;
+  }finally{
+    submit.disabled=false;
+  }
+});
+
+document.getElementById('logoutBtn').addEventListener('click',async()=>{
+  if(wsConnection)wsConnection.close();
+  currentUser=null;
+  document.getElementById('usersNav').hidden=true;
+  renderUserProfile();
+  if(currentPage==='Foydalanuvchilar')document.querySelector('[data-page="Bosh sahifa"]').click();
+  try{
+    await fetch(`${API_HTTP}/auth/logout`,{method:'POST',credentials:'include'});
+    showLogin(t('auth.loggedOut'),'auth.loggedOut');
+  }catch(error){
+    showLogin(t('auth.connectionLost'),'auth.connectionLost');
+  }
+});
+
+document.getElementById('createUserForm').addEventListener('submit',async event=>{
+  event.preventDefault();
+  const form=event.currentTarget;
+  const message=document.getElementById('usersMessage');
+  const button=document.getElementById('createUserButton');
+  if(!currentUser?.is_admin){
+    message.textContent=t('users.forbidden');
+    message.classList.add('error');
+    return;
+  }
+  button.disabled=true;
+  message.classList.remove('error');
+  message.textContent=t('users.creating');
+  try{
+    const response=await fetch(`${API_HTTP}/users`,{
+      method:'POST',
+      credentials:'include',
+      body:new FormData(form)
+    });
+    if(!response.ok){
+      const errorKeys={403:'users.forbidden',409:'users.duplicate',413:'users.avatarTooLarge',415:'users.avatarType',422:'users.invalid'};
+      message.textContent=t(errorKeys[response.status]||'users.connectionFailed');
+      message.classList.add('error');
+      return;
+    }
+    await response.json();
+    form.reset();
+    const refreshed=await loadUsers();
+    message.textContent=refreshed?t('users.created'):`${t('users.created')} ${t('users.listRefreshFailed')}`;
+    message.classList.toggle('error',!refreshed);
+  }catch(error){
+    message.textContent=t('users.connectionFailed');
+    message.classList.add('error');
+  }finally{
+    button.disabled=false;
+  }
+});
+
+document.getElementById('languageSelect').addEventListener('change',event=>{
+  language=event.target.value==='ru'?'ru':'uz';
+  storage.set('neonLanguage',language);
+  applyLanguage();
+});
+document.getElementById('themeToggle').addEventListener('click',()=>{
+  setTheme(activeTheme==='dark'?'light':'dark');
+  applyLanguage();
+});
+function connect(){
+  if(!authenticated)return;
+  let ws;try{ws=new WebSocket(API_WS)}catch(e){setTimeout(connect,3000);return}
+  wsConnection=ws;
+  ws.onopen=()=>{window.LIVE=true};
+  ws.onclose=e=>{
+    window.LIVE=false;
+    if(e.code===4401){showLogin(t('auth.sessionExpired'),'auth.sessionExpired');return}
+    if(authenticated)setTimeout(connect,3000);
+  };
+  ws.onmessage=e=>{
+    const d=JSON.parse(e.data);
+    CAMS.forEach((c,i)=>{if(d.counts[c.id]!==undefined)counts[i]=d.counts[c.id]});
+    d.alerts.forEach(a=>{const i=CAMS.findIndex(c=>c.id===a.cam);if(i>=0)openCam(i,true)});
+  };
+}
+setTheme(activeTheme);
+applyLanguage();
+checkAuthentication();
+</script></body></html>

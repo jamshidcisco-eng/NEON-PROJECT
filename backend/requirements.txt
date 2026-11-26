@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+ultralytics
+insightface
+onnxruntime
+opencv-python
+numpy
+python-multipart
+python-dotenv

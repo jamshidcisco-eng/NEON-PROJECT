@@ -1,0 +1,6 @@
+/.venv/
+backend/.env
+backend/venv/
+backend/users.sqlite3*
+__pycache__/
+*.py[cod]
